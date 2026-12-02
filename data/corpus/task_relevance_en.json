@@ -1,0 +1,2402 @@
+[
+  {
+    "corpus_id": "1",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? This situation should focus on repeated fever with vomiting, and it is reasonable to monitor mental status, urine output, and dehydration signs and seek pediatric care promptly."
+  },
+  {
+    "corpus_id": "2",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? A practical approach is to revise the resume project description, then highlight achievements and keywords, and finally adjust the target job position."
+  },
+  {
+    "corpus_id": "3",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? From a medical perspective, chest tightness with sweating is an important clue; you should consider possible cardiac risk, then seek urgent medical evaluation."
+  },
+  {
+    "corpus_id": "4",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? You could start by plan a weekend camping route, continue to check campsite parking availability, and later prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "5",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? The key medical points are to recognize blood pressure repeatedly above 150/95 mmHg, to measure blood pressure regularly, and to bring the blood pressure record to follow-up."
+  },
+  {
+    "corpus_id": "6",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? For this plan, it helps to compare short-term fund performance, also review recent net value changes, and remember to control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "7",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? This situation should focus on black stool with dizziness and weakness, and it is reasonable to watch for gastrointestinal bleeding and go to emergency care or gastroenterology."
+  },
+  {
+    "corpus_id": "8",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? A practical approach is to organize a movie watchlist, then choose comedy or mystery films, and finally buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "9",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? From a medical perspective, shortness of breath after cough and fever is an important clue; you should evaluate lung infection and oxygen risk, then visit respiratory clinic or emergency care."
+  },
+  {
+    "corpus_id": "10",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? You could start by clean the kitchen storage shelves, continue to sort seasoning bottles by category, and later replace old food containers."
+  },
+  {
+    "corpus_id": "11",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? The key medical points are to recognize palpitations and hand tremor, to review thyroid function and medication dose, and to follow up with endocrinology."
+  },
+  {
+    "corpus_id": "12",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? For this plan, it helps to choose a phone case color, also compare screen protector prices, and remember to order accessories during a discount."
+  },
+  {
+    "corpus_id": "13",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? This situation should focus on right lower abdominal pain with fever, and it is reasonable to consider appendicitis or abdominal infection and seek urgent surgical evaluation."
+  },
+  {
+    "corpus_id": "14",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? A practical approach is to book a train ticket for the holiday, then check hotel cancellation rules, and finally pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "15",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? From a medical perspective, post-meal blood sugar above 11.1 mmol/L is an important clue; you should review diet, medication, and glucose records, then consult an endocrinologist."
+  },
+  {
+    "corpus_id": "16",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? You could start by practice a guitar chord progression, continue to record a short melody, and later adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "17",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? The key medical points are to recognize facial swelling and wheezing after seafood, to consider a serious allergic reaction, and to seek emergency care immediately."
+  },
+  {
+    "corpus_id": "18",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? For this plan, it helps to write a monthly reading plan, also select two history books, and remember to summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "19",
+    "content": "I have toothache with facial swelling and fever. What is important medically? This situation should focus on toothache with facial swelling and fever, and it is reasonable to assess risk of spreading infection and see a dentist or oral surgery clinic quickly."
+  },
+  {
+    "corpus_id": "20",
+    "content": "I have toothache with facial swelling and fever. What is important medically? A practical approach is to water the balcony plants, then trim yellow leaves, and finally move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "21",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? From a medical perspective, slurred speech and one-sided weakness is an important clue; you should suspect acute stroke, then call emergency services immediately."
+  },
+  {
+    "corpus_id": "22",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? You could start by revise the resume project description, continue to highlight achievements and keywords, and later adjust the target job position."
+  },
+  {
+    "corpus_id": "23",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? The key medical points are to recognize asthma symptoms are worse, to increased inhaler use, and to seek medical review for control adjustment."
+  },
+  {
+    "corpus_id": "24",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? For this plan, it helps to plan a weekend camping route, also check campsite parking availability, and remember to prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "25",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? This situation should focus on abdominal pain and vaginal bleeding, and it is reasonable to possible pregnancy-related emergency and contact obstetric care immediately."
+  },
+  {
+    "corpus_id": "26",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? A practical approach is to compare short-term fund performance, then review recent net value changes, and finally control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "27",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? From a medical perspective, severe flank pain and blood in urine is an important clue; you should consider kidney stone or urinary tract problem, then seek urology or emergency evaluation."
+  },
+  {
+    "corpus_id": "28",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? You could start by organize a movie watchlist, continue to choose comedy or mystery films, and later buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "29",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? The key medical points are to recognize red swollen wound, to painful and warm, and to assess for skin infection."
+  },
+  {
+    "corpus_id": "30",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? For this plan, it helps to clean the kitchen storage shelves, also sort seasoning bottles by category, and remember to replace old food containers."
+  },
+  {
+    "corpus_id": "31",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? This situation should focus on diarrhea with dizziness, and it is reasonable to very little urination and evaluate dehydration and fluid replacement."
+  },
+  {
+    "corpus_id": "32",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? A practical approach is to choose a phone case color, then compare screen protector prices, and finally order accessories during a discount."
+  },
+  {
+    "corpus_id": "33",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? From a medical perspective, new severe headache with blurred vision is an important clue; you should rule out dangerous headache causes, then seek prompt medical assessment."
+  },
+  {
+    "corpus_id": "34",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? You could start by book a train ticket for the holiday, continue to check hotel cancellation rules, and later pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "35",
+    "content": "My child has ear pain and fever at night. What is the right response? The key medical points are to recognize ear pain and fever, to monitor hearing, discharge, and pain severity, and to arrange pediatric or ENT evaluation."
+  },
+  {
+    "corpus_id": "36",
+    "content": "My child has ear pain and fever at night. What is the right response? For this plan, it helps to practice a guitar chord progression, also record a short melody, and remember to adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "37",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? This situation should focus on tired, pale, and short of breath, and it is reasonable to check blood count and iron status and discuss anemia evaluation with a clinician."
+  },
+  {
+    "corpus_id": "38",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? A practical approach is to write a monthly reading plan, then select two history books, and finally summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "39",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? From a medical perspective, rash after starting a new antibiotic is an important clue; you should consider medication allergy, then contact the prescribing clinician."
+  },
+  {
+    "corpus_id": "40",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? You could start by water the balcony plants, continue to trim yellow leaves, and later move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "41",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? The key medical points are to recognize yellow eyes and dark urine, to evaluate possible liver or bile duct disease, and to seek medical testing promptly."
+  },
+  {
+    "corpus_id": "42",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? For this plan, it helps to revise the resume project description, also highlight achievements and keywords, and remember to adjust the target job position."
+  },
+  {
+    "corpus_id": "43",
+    "content": "I have burning urination and lower abdominal pain. What is likely? This situation should focus on burning urination and lower abdominal pain, and it is reasonable to consider urinary tract infection and get urine testing and medical advice."
+  },
+  {
+    "corpus_id": "44",
+    "content": "I have burning urination and lower abdominal pain. What is likely? A practical approach is to plan a weekend camping route, then check campsite parking availability, and finally prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "45",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? From a medical perspective, back pain shooting down the leg is an important clue; you should watch for weakness or numbness, then seek evaluation if symptoms progress."
+  },
+  {
+    "corpus_id": "46",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? You could start by compare short-term fund performance, continue to review recent net value changes, and later control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "47",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? The key medical points are to recognize painful eye with blurry vision, to possible eye emergency, and to see ophthalmology urgently."
+  },
+  {
+    "corpus_id": "48",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? For this plan, it helps to organize a movie watchlist, also choose comedy or mystery films, and remember to buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "49",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? This situation should focus on newborn feeding poorly, and it is reasonable to unusually sleepy and seek urgent pediatric assessment."
+  },
+  {
+    "corpus_id": "50",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? A practical approach is to clean the kitchen storage shelves, then sort seasoning bottles by category, and finally replace old food containers."
+  },
+  {
+    "corpus_id": "51",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? From a medical perspective, fever with stiff neck is an important clue; you should severe headache, then urgent evaluation for meningitis risk."
+  },
+  {
+    "corpus_id": "52",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? You could start by choose a phone case color, continue to compare screen protector prices, and later order accessories during a discount."
+  },
+  {
+    "corpus_id": "53",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? The key medical points are to recognize swollen painful warm calf, to consider deep vein thrombosis, and to seek prompt medical evaluation."
+  },
+  {
+    "corpus_id": "54",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? For this plan, it helps to book a train ticket for the holiday, also check hotel cancellation rules, and remember to pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "55",
+    "content": "I burned my hand and blisters appeared. How should I handle it? This situation should focus on hand burn with blisters, and it is reasonable to cool the burn and protect the skin and seek care if large or severe."
+  },
+  {
+    "corpus_id": "56",
+    "content": "I burned my hand and blisters appeared. How should I handle it? A practical approach is to practice a guitar chord progression, then record a short melody, and finally adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "57",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? From a medical perspective, vomiting and diarrhea after leftovers is an important clue; you should monitor hydration and fever, then seek care if severe or persistent."
+  },
+  {
+    "corpus_id": "58",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? You could start by write a monthly reading plan, continue to select two history books, and later summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "59",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? The key medical points are to recognize rapid heartbeat and chest discomfort, to rule out cardiac symptoms when uncertain, and to seek medical advice if severe or new."
+  },
+  {
+    "corpus_id": "60",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? For this plan, it helps to water the balcony plants, also trim yellow leaves, and remember to move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "61",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? This situation should focus on repeated fever with vomiting, and it is reasonable to monitor mental status, urine output, and dehydration signs and seek pediatric care promptly."
+  },
+  {
+    "corpus_id": "62",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? A practical approach is to revise the resume project description, then highlight achievements and keywords, and finally adjust the target job position."
+  },
+  {
+    "corpus_id": "63",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? From a medical perspective, chest tightness with sweating is an important clue; you should consider possible cardiac risk, then seek urgent medical evaluation."
+  },
+  {
+    "corpus_id": "64",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? You could start by plan a weekend camping route, continue to check campsite parking availability, and later prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "65",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? The key medical points are to recognize blood pressure repeatedly above 150/95 mmHg, to measure blood pressure regularly, and to bring the blood pressure record to follow-up."
+  },
+  {
+    "corpus_id": "66",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? For this plan, it helps to compare short-term fund performance, also review recent net value changes, and remember to control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "67",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? This situation should focus on black stool with dizziness and weakness, and it is reasonable to watch for gastrointestinal bleeding and go to emergency care or gastroenterology."
+  },
+  {
+    "corpus_id": "68",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? A practical approach is to organize a movie watchlist, then choose comedy or mystery films, and finally buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "69",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? From a medical perspective, shortness of breath after cough and fever is an important clue; you should evaluate lung infection and oxygen risk, then visit respiratory clinic or emergency care."
+  },
+  {
+    "corpus_id": "70",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? You could start by clean the kitchen storage shelves, continue to sort seasoning bottles by category, and later replace old food containers."
+  },
+  {
+    "corpus_id": "71",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? The key medical points are to recognize palpitations and hand tremor, to review thyroid function and medication dose, and to follow up with endocrinology."
+  },
+  {
+    "corpus_id": "72",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? For this plan, it helps to choose a phone case color, also compare screen protector prices, and remember to order accessories during a discount."
+  },
+  {
+    "corpus_id": "73",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? This situation should focus on right lower abdominal pain with fever, and it is reasonable to consider appendicitis or abdominal infection and seek urgent surgical evaluation."
+  },
+  {
+    "corpus_id": "74",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? A practical approach is to book a train ticket for the holiday, then check hotel cancellation rules, and finally pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "75",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? From a medical perspective, post-meal blood sugar above 11.1 mmol/L is an important clue; you should review diet, medication, and glucose records, then consult an endocrinologist."
+  },
+  {
+    "corpus_id": "76",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? You could start by practice a guitar chord progression, continue to record a short melody, and later adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "77",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? The key medical points are to recognize facial swelling and wheezing after seafood, to consider a serious allergic reaction, and to seek emergency care immediately."
+  },
+  {
+    "corpus_id": "78",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? For this plan, it helps to write a monthly reading plan, also select two history books, and remember to summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "79",
+    "content": "I have toothache with facial swelling and fever. What is important medically? This situation should focus on toothache with facial swelling and fever, and it is reasonable to assess risk of spreading infection and see a dentist or oral surgery clinic quickly."
+  },
+  {
+    "corpus_id": "80",
+    "content": "I have toothache with facial swelling and fever. What is important medically? A practical approach is to water the balcony plants, then trim yellow leaves, and finally move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "81",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? From a medical perspective, slurred speech and one-sided weakness is an important clue; you should suspect acute stroke, then call emergency services immediately."
+  },
+  {
+    "corpus_id": "82",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? You could start by revise the resume project description, continue to highlight achievements and keywords, and later adjust the target job position."
+  },
+  {
+    "corpus_id": "83",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? The key medical points are to recognize asthma symptoms are worse, to increased inhaler use, and to seek medical review for control adjustment."
+  },
+  {
+    "corpus_id": "84",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? For this plan, it helps to plan a weekend camping route, also check campsite parking availability, and remember to prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "85",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? This situation should focus on abdominal pain and vaginal bleeding, and it is reasonable to possible pregnancy-related emergency and contact obstetric care immediately."
+  },
+  {
+    "corpus_id": "86",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? A practical approach is to compare short-term fund performance, then review recent net value changes, and finally control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "87",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? From a medical perspective, severe flank pain and blood in urine is an important clue; you should consider kidney stone or urinary tract problem, then seek urology or emergency evaluation."
+  },
+  {
+    "corpus_id": "88",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? You could start by organize a movie watchlist, continue to choose comedy or mystery films, and later buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "89",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? The key medical points are to recognize red swollen wound, to painful and warm, and to assess for skin infection."
+  },
+  {
+    "corpus_id": "90",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? For this plan, it helps to clean the kitchen storage shelves, also sort seasoning bottles by category, and remember to replace old food containers."
+  },
+  {
+    "corpus_id": "91",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? This situation should focus on diarrhea with dizziness, and it is reasonable to very little urination and evaluate dehydration and fluid replacement."
+  },
+  {
+    "corpus_id": "92",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? A practical approach is to choose a phone case color, then compare screen protector prices, and finally order accessories during a discount."
+  },
+  {
+    "corpus_id": "93",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? From a medical perspective, new severe headache with blurred vision is an important clue; you should rule out dangerous headache causes, then seek prompt medical assessment."
+  },
+  {
+    "corpus_id": "94",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? You could start by book a train ticket for the holiday, continue to check hotel cancellation rules, and later pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "95",
+    "content": "My child has ear pain and fever at night. What is the right response? The key medical points are to recognize ear pain and fever, to monitor hearing, discharge, and pain severity, and to arrange pediatric or ENT evaluation."
+  },
+  {
+    "corpus_id": "96",
+    "content": "My child has ear pain and fever at night. What is the right response? For this plan, it helps to practice a guitar chord progression, also record a short melody, and remember to adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "97",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? This situation should focus on tired, pale, and short of breath, and it is reasonable to check blood count and iron status and discuss anemia evaluation with a clinician."
+  },
+  {
+    "corpus_id": "98",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? A practical approach is to write a monthly reading plan, then select two history books, and finally summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "99",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? From a medical perspective, rash after starting a new antibiotic is an important clue; you should consider medication allergy, then contact the prescribing clinician."
+  },
+  {
+    "corpus_id": "100",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? You could start by water the balcony plants, continue to trim yellow leaves, and later move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "101",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? The key medical points are to recognize yellow eyes and dark urine, to evaluate possible liver or bile duct disease, and to seek medical testing promptly."
+  },
+  {
+    "corpus_id": "102",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? For this plan, it helps to revise the resume project description, also highlight achievements and keywords, and remember to adjust the target job position."
+  },
+  {
+    "corpus_id": "103",
+    "content": "I have burning urination and lower abdominal pain. What is likely? This situation should focus on burning urination and lower abdominal pain, and it is reasonable to consider urinary tract infection and get urine testing and medical advice."
+  },
+  {
+    "corpus_id": "104",
+    "content": "I have burning urination and lower abdominal pain. What is likely? A practical approach is to plan a weekend camping route, then check campsite parking availability, and finally prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "105",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? From a medical perspective, back pain shooting down the leg is an important clue; you should watch for weakness or numbness, then seek evaluation if symptoms progress."
+  },
+  {
+    "corpus_id": "106",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? You could start by compare short-term fund performance, continue to review recent net value changes, and later control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "107",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? The key medical points are to recognize painful eye with blurry vision, to possible eye emergency, and to see ophthalmology urgently."
+  },
+  {
+    "corpus_id": "108",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? For this plan, it helps to organize a movie watchlist, also choose comedy or mystery films, and remember to buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "109",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? This situation should focus on newborn feeding poorly, and it is reasonable to unusually sleepy and seek urgent pediatric assessment."
+  },
+  {
+    "corpus_id": "110",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? A practical approach is to clean the kitchen storage shelves, then sort seasoning bottles by category, and finally replace old food containers."
+  },
+  {
+    "corpus_id": "111",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? From a medical perspective, fever with stiff neck is an important clue; you should severe headache, then urgent evaluation for meningitis risk."
+  },
+  {
+    "corpus_id": "112",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? You could start by choose a phone case color, continue to compare screen protector prices, and later order accessories during a discount."
+  },
+  {
+    "corpus_id": "113",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? The key medical points are to recognize swollen painful warm calf, to consider deep vein thrombosis, and to seek prompt medical evaluation."
+  },
+  {
+    "corpus_id": "114",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? For this plan, it helps to book a train ticket for the holiday, also check hotel cancellation rules, and remember to pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "115",
+    "content": "I burned my hand and blisters appeared. How should I handle it? This situation should focus on hand burn with blisters, and it is reasonable to cool the burn and protect the skin and seek care if large or severe."
+  },
+  {
+    "corpus_id": "116",
+    "content": "I burned my hand and blisters appeared. How should I handle it? A practical approach is to practice a guitar chord progression, then record a short melody, and finally adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "117",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? From a medical perspective, vomiting and diarrhea after leftovers is an important clue; you should monitor hydration and fever, then seek care if severe or persistent."
+  },
+  {
+    "corpus_id": "118",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? You could start by write a monthly reading plan, continue to select two history books, and later summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "119",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? The key medical points are to recognize rapid heartbeat and chest discomfort, to rule out cardiac symptoms when uncertain, and to seek medical advice if severe or new."
+  },
+  {
+    "corpus_id": "120",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? For this plan, it helps to water the balcony plants, also trim yellow leaves, and remember to move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "121",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? This situation should focus on repeated fever with vomiting, and it is reasonable to monitor mental status, urine output, and dehydration signs and seek pediatric care promptly."
+  },
+  {
+    "corpus_id": "122",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? A practical approach is to revise the resume project description, then highlight achievements and keywords, and finally adjust the target job position."
+  },
+  {
+    "corpus_id": "123",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? From a medical perspective, chest tightness with sweating is an important clue; you should consider possible cardiac risk, then seek urgent medical evaluation."
+  },
+  {
+    "corpus_id": "124",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? You could start by plan a weekend camping route, continue to check campsite parking availability, and later prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "125",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? The key medical points are to recognize blood pressure repeatedly above 150/95 mmHg, to measure blood pressure regularly, and to bring the blood pressure record to follow-up."
+  },
+  {
+    "corpus_id": "126",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? For this plan, it helps to compare short-term fund performance, also review recent net value changes, and remember to control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "127",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? This situation should focus on black stool with dizziness and weakness, and it is reasonable to watch for gastrointestinal bleeding and go to emergency care or gastroenterology."
+  },
+  {
+    "corpus_id": "128",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? A practical approach is to organize a movie watchlist, then choose comedy or mystery films, and finally buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "129",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? From a medical perspective, shortness of breath after cough and fever is an important clue; you should evaluate lung infection and oxygen risk, then visit respiratory clinic or emergency care."
+  },
+  {
+    "corpus_id": "130",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? You could start by clean the kitchen storage shelves, continue to sort seasoning bottles by category, and later replace old food containers."
+  },
+  {
+    "corpus_id": "131",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? The key medical points are to recognize palpitations and hand tremor, to review thyroid function and medication dose, and to follow up with endocrinology."
+  },
+  {
+    "corpus_id": "132",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? For this plan, it helps to choose a phone case color, also compare screen protector prices, and remember to order accessories during a discount."
+  },
+  {
+    "corpus_id": "133",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? This situation should focus on right lower abdominal pain with fever, and it is reasonable to consider appendicitis or abdominal infection and seek urgent surgical evaluation."
+  },
+  {
+    "corpus_id": "134",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? A practical approach is to book a train ticket for the holiday, then check hotel cancellation rules, and finally pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "135",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? From a medical perspective, post-meal blood sugar above 11.1 mmol/L is an important clue; you should review diet, medication, and glucose records, then consult an endocrinologist."
+  },
+  {
+    "corpus_id": "136",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? You could start by practice a guitar chord progression, continue to record a short melody, and later adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "137",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? The key medical points are to recognize facial swelling and wheezing after seafood, to consider a serious allergic reaction, and to seek emergency care immediately."
+  },
+  {
+    "corpus_id": "138",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? For this plan, it helps to write a monthly reading plan, also select two history books, and remember to summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "139",
+    "content": "I have toothache with facial swelling and fever. What is important medically? This situation should focus on toothache with facial swelling and fever, and it is reasonable to assess risk of spreading infection and see a dentist or oral surgery clinic quickly."
+  },
+  {
+    "corpus_id": "140",
+    "content": "I have toothache with facial swelling and fever. What is important medically? A practical approach is to water the balcony plants, then trim yellow leaves, and finally move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "141",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? From a medical perspective, slurred speech and one-sided weakness is an important clue; you should suspect acute stroke, then call emergency services immediately."
+  },
+  {
+    "corpus_id": "142",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? You could start by revise the resume project description, continue to highlight achievements and keywords, and later adjust the target job position."
+  },
+  {
+    "corpus_id": "143",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? The key medical points are to recognize asthma symptoms are worse, to increased inhaler use, and to seek medical review for control adjustment."
+  },
+  {
+    "corpus_id": "144",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? For this plan, it helps to plan a weekend camping route, also check campsite parking availability, and remember to prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "145",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? This situation should focus on abdominal pain and vaginal bleeding, and it is reasonable to possible pregnancy-related emergency and contact obstetric care immediately."
+  },
+  {
+    "corpus_id": "146",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? A practical approach is to compare short-term fund performance, then review recent net value changes, and finally control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "147",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? From a medical perspective, severe flank pain and blood in urine is an important clue; you should consider kidney stone or urinary tract problem, then seek urology or emergency evaluation."
+  },
+  {
+    "corpus_id": "148",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? You could start by organize a movie watchlist, continue to choose comedy or mystery films, and later buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "149",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? The key medical points are to recognize red swollen wound, to painful and warm, and to assess for skin infection."
+  },
+  {
+    "corpus_id": "150",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? For this plan, it helps to clean the kitchen storage shelves, also sort seasoning bottles by category, and remember to replace old food containers."
+  },
+  {
+    "corpus_id": "151",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? This situation should focus on diarrhea with dizziness, and it is reasonable to very little urination and evaluate dehydration and fluid replacement."
+  },
+  {
+    "corpus_id": "152",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? A practical approach is to choose a phone case color, then compare screen protector prices, and finally order accessories during a discount."
+  },
+  {
+    "corpus_id": "153",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? From a medical perspective, new severe headache with blurred vision is an important clue; you should rule out dangerous headache causes, then seek prompt medical assessment."
+  },
+  {
+    "corpus_id": "154",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? You could start by book a train ticket for the holiday, continue to check hotel cancellation rules, and later pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "155",
+    "content": "My child has ear pain and fever at night. What is the right response? The key medical points are to recognize ear pain and fever, to monitor hearing, discharge, and pain severity, and to arrange pediatric or ENT evaluation."
+  },
+  {
+    "corpus_id": "156",
+    "content": "My child has ear pain and fever at night. What is the right response? For this plan, it helps to practice a guitar chord progression, also record a short melody, and remember to adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "157",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? This situation should focus on tired, pale, and short of breath, and it is reasonable to check blood count and iron status and discuss anemia evaluation with a clinician."
+  },
+  {
+    "corpus_id": "158",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? A practical approach is to write a monthly reading plan, then select two history books, and finally summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "159",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? From a medical perspective, rash after starting a new antibiotic is an important clue; you should consider medication allergy, then contact the prescribing clinician."
+  },
+  {
+    "corpus_id": "160",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? You could start by water the balcony plants, continue to trim yellow leaves, and later move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "161",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? The key medical points are to recognize yellow eyes and dark urine, to evaluate possible liver or bile duct disease, and to seek medical testing promptly."
+  },
+  {
+    "corpus_id": "162",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? For this plan, it helps to revise the resume project description, also highlight achievements and keywords, and remember to adjust the target job position."
+  },
+  {
+    "corpus_id": "163",
+    "content": "I have burning urination and lower abdominal pain. What is likely? This situation should focus on burning urination and lower abdominal pain, and it is reasonable to consider urinary tract infection and get urine testing and medical advice."
+  },
+  {
+    "corpus_id": "164",
+    "content": "I have burning urination and lower abdominal pain. What is likely? A practical approach is to plan a weekend camping route, then check campsite parking availability, and finally prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "165",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? From a medical perspective, back pain shooting down the leg is an important clue; you should watch for weakness or numbness, then seek evaluation if symptoms progress."
+  },
+  {
+    "corpus_id": "166",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? You could start by compare short-term fund performance, continue to review recent net value changes, and later control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "167",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? The key medical points are to recognize painful eye with blurry vision, to possible eye emergency, and to see ophthalmology urgently."
+  },
+  {
+    "corpus_id": "168",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? For this plan, it helps to organize a movie watchlist, also choose comedy or mystery films, and remember to buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "169",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? This situation should focus on newborn feeding poorly, and it is reasonable to unusually sleepy and seek urgent pediatric assessment."
+  },
+  {
+    "corpus_id": "170",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? A practical approach is to clean the kitchen storage shelves, then sort seasoning bottles by category, and finally replace old food containers."
+  },
+  {
+    "corpus_id": "171",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? From a medical perspective, fever with stiff neck is an important clue; you should severe headache, then urgent evaluation for meningitis risk."
+  },
+  {
+    "corpus_id": "172",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? You could start by choose a phone case color, continue to compare screen protector prices, and later order accessories during a discount."
+  },
+  {
+    "corpus_id": "173",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? The key medical points are to recognize swollen painful warm calf, to consider deep vein thrombosis, and to seek prompt medical evaluation."
+  },
+  {
+    "corpus_id": "174",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? For this plan, it helps to book a train ticket for the holiday, also check hotel cancellation rules, and remember to pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "175",
+    "content": "I burned my hand and blisters appeared. How should I handle it? This situation should focus on hand burn with blisters, and it is reasonable to cool the burn and protect the skin and seek care if large or severe."
+  },
+  {
+    "corpus_id": "176",
+    "content": "I burned my hand and blisters appeared. How should I handle it? A practical approach is to practice a guitar chord progression, then record a short melody, and finally adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "177",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? From a medical perspective, vomiting and diarrhea after leftovers is an important clue; you should monitor hydration and fever, then seek care if severe or persistent."
+  },
+  {
+    "corpus_id": "178",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? You could start by write a monthly reading plan, continue to select two history books, and later summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "179",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? The key medical points are to recognize rapid heartbeat and chest discomfort, to rule out cardiac symptoms when uncertain, and to seek medical advice if severe or new."
+  },
+  {
+    "corpus_id": "180",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? For this plan, it helps to water the balcony plants, also trim yellow leaves, and remember to move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "181",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? This situation should focus on repeated fever with vomiting, and it is reasonable to monitor mental status, urine output, and dehydration signs and seek pediatric care promptly."
+  },
+  {
+    "corpus_id": "182",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? A practical approach is to revise the resume project description, then highlight achievements and keywords, and finally adjust the target job position."
+  },
+  {
+    "corpus_id": "183",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? From a medical perspective, chest tightness with sweating is an important clue; you should consider possible cardiac risk, then seek urgent medical evaluation."
+  },
+  {
+    "corpus_id": "184",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? You could start by plan a weekend camping route, continue to check campsite parking availability, and later prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "185",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? The key medical points are to recognize blood pressure repeatedly above 150/95 mmHg, to measure blood pressure regularly, and to bring the blood pressure record to follow-up."
+  },
+  {
+    "corpus_id": "186",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? For this plan, it helps to compare short-term fund performance, also review recent net value changes, and remember to control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "187",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? This situation should focus on black stool with dizziness and weakness, and it is reasonable to watch for gastrointestinal bleeding and go to emergency care or gastroenterology."
+  },
+  {
+    "corpus_id": "188",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? A practical approach is to organize a movie watchlist, then choose comedy or mystery films, and finally buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "189",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? From a medical perspective, shortness of breath after cough and fever is an important clue; you should evaluate lung infection and oxygen risk, then visit respiratory clinic or emergency care."
+  },
+  {
+    "corpus_id": "190",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? You could start by clean the kitchen storage shelves, continue to sort seasoning bottles by category, and later replace old food containers."
+  },
+  {
+    "corpus_id": "191",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? The key medical points are to recognize palpitations and hand tremor, to review thyroid function and medication dose, and to follow up with endocrinology."
+  },
+  {
+    "corpus_id": "192",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? For this plan, it helps to choose a phone case color, also compare screen protector prices, and remember to order accessories during a discount."
+  },
+  {
+    "corpus_id": "193",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? This situation should focus on right lower abdominal pain with fever, and it is reasonable to consider appendicitis or abdominal infection and seek urgent surgical evaluation."
+  },
+  {
+    "corpus_id": "194",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? A practical approach is to book a train ticket for the holiday, then check hotel cancellation rules, and finally pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "195",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? From a medical perspective, post-meal blood sugar above 11.1 mmol/L is an important clue; you should review diet, medication, and glucose records, then consult an endocrinologist."
+  },
+  {
+    "corpus_id": "196",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? You could start by practice a guitar chord progression, continue to record a short melody, and later adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "197",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? The key medical points are to recognize facial swelling and wheezing after seafood, to consider a serious allergic reaction, and to seek emergency care immediately."
+  },
+  {
+    "corpus_id": "198",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? For this plan, it helps to write a monthly reading plan, also select two history books, and remember to summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "199",
+    "content": "I have toothache with facial swelling and fever. What is important medically? This situation should focus on toothache with facial swelling and fever, and it is reasonable to assess risk of spreading infection and see a dentist or oral surgery clinic quickly."
+  },
+  {
+    "corpus_id": "200",
+    "content": "I have toothache with facial swelling and fever. What is important medically? A practical approach is to water the balcony plants, then trim yellow leaves, and finally move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "201",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? From a medical perspective, slurred speech and one-sided weakness is an important clue; you should suspect acute stroke, then call emergency services immediately."
+  },
+  {
+    "corpus_id": "202",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? You could start by revise the resume project description, continue to highlight achievements and keywords, and later adjust the target job position."
+  },
+  {
+    "corpus_id": "203",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? The key medical points are to recognize asthma symptoms are worse, to increased inhaler use, and to seek medical review for control adjustment."
+  },
+  {
+    "corpus_id": "204",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? For this plan, it helps to plan a weekend camping route, also check campsite parking availability, and remember to prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "205",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? This situation should focus on abdominal pain and vaginal bleeding, and it is reasonable to possible pregnancy-related emergency and contact obstetric care immediately."
+  },
+  {
+    "corpus_id": "206",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? A practical approach is to compare short-term fund performance, then review recent net value changes, and finally control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "207",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? From a medical perspective, severe flank pain and blood in urine is an important clue; you should consider kidney stone or urinary tract problem, then seek urology or emergency evaluation."
+  },
+  {
+    "corpus_id": "208",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? You could start by organize a movie watchlist, continue to choose comedy or mystery films, and later buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "209",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? The key medical points are to recognize red swollen wound, to painful and warm, and to assess for skin infection."
+  },
+  {
+    "corpus_id": "210",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? For this plan, it helps to clean the kitchen storage shelves, also sort seasoning bottles by category, and remember to replace old food containers."
+  },
+  {
+    "corpus_id": "211",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? This situation should focus on diarrhea with dizziness, and it is reasonable to very little urination and evaluate dehydration and fluid replacement."
+  },
+  {
+    "corpus_id": "212",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? A practical approach is to choose a phone case color, then compare screen protector prices, and finally order accessories during a discount."
+  },
+  {
+    "corpus_id": "213",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? From a medical perspective, new severe headache with blurred vision is an important clue; you should rule out dangerous headache causes, then seek prompt medical assessment."
+  },
+  {
+    "corpus_id": "214",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? You could start by book a train ticket for the holiday, continue to check hotel cancellation rules, and later pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "215",
+    "content": "My child has ear pain and fever at night. What is the right response? The key medical points are to recognize ear pain and fever, to monitor hearing, discharge, and pain severity, and to arrange pediatric or ENT evaluation."
+  },
+  {
+    "corpus_id": "216",
+    "content": "My child has ear pain and fever at night. What is the right response? For this plan, it helps to practice a guitar chord progression, also record a short melody, and remember to adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "217",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? This situation should focus on tired, pale, and short of breath, and it is reasonable to check blood count and iron status and discuss anemia evaluation with a clinician."
+  },
+  {
+    "corpus_id": "218",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? A practical approach is to write a monthly reading plan, then select two history books, and finally summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "219",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? From a medical perspective, rash after starting a new antibiotic is an important clue; you should consider medication allergy, then contact the prescribing clinician."
+  },
+  {
+    "corpus_id": "220",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? You could start by water the balcony plants, continue to trim yellow leaves, and later move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "221",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? The key medical points are to recognize yellow eyes and dark urine, to evaluate possible liver or bile duct disease, and to seek medical testing promptly."
+  },
+  {
+    "corpus_id": "222",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? For this plan, it helps to revise the resume project description, also highlight achievements and keywords, and remember to adjust the target job position."
+  },
+  {
+    "corpus_id": "223",
+    "content": "I have burning urination and lower abdominal pain. What is likely? This situation should focus on burning urination and lower abdominal pain, and it is reasonable to consider urinary tract infection and get urine testing and medical advice."
+  },
+  {
+    "corpus_id": "224",
+    "content": "I have burning urination and lower abdominal pain. What is likely? A practical approach is to plan a weekend camping route, then check campsite parking availability, and finally prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "225",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? From a medical perspective, back pain shooting down the leg is an important clue; you should watch for weakness or numbness, then seek evaluation if symptoms progress."
+  },
+  {
+    "corpus_id": "226",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? You could start by compare short-term fund performance, continue to review recent net value changes, and later control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "227",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? The key medical points are to recognize painful eye with blurry vision, to possible eye emergency, and to see ophthalmology urgently."
+  },
+  {
+    "corpus_id": "228",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? For this plan, it helps to organize a movie watchlist, also choose comedy or mystery films, and remember to buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "229",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? This situation should focus on newborn feeding poorly, and it is reasonable to unusually sleepy and seek urgent pediatric assessment."
+  },
+  {
+    "corpus_id": "230",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? A practical approach is to clean the kitchen storage shelves, then sort seasoning bottles by category, and finally replace old food containers."
+  },
+  {
+    "corpus_id": "231",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? From a medical perspective, fever with stiff neck is an important clue; you should severe headache, then urgent evaluation for meningitis risk."
+  },
+  {
+    "corpus_id": "232",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? You could start by choose a phone case color, continue to compare screen protector prices, and later order accessories during a discount."
+  },
+  {
+    "corpus_id": "233",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? The key medical points are to recognize swollen painful warm calf, to consider deep vein thrombosis, and to seek prompt medical evaluation."
+  },
+  {
+    "corpus_id": "234",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? For this plan, it helps to book a train ticket for the holiday, also check hotel cancellation rules, and remember to pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "235",
+    "content": "I burned my hand and blisters appeared. How should I handle it? This situation should focus on hand burn with blisters, and it is reasonable to cool the burn and protect the skin and seek care if large or severe."
+  },
+  {
+    "corpus_id": "236",
+    "content": "I burned my hand and blisters appeared. How should I handle it? A practical approach is to practice a guitar chord progression, then record a short melody, and finally adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "237",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? From a medical perspective, vomiting and diarrhea after leftovers is an important clue; you should monitor hydration and fever, then seek care if severe or persistent."
+  },
+  {
+    "corpus_id": "238",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? You could start by write a monthly reading plan, continue to select two history books, and later summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "239",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? The key medical points are to recognize rapid heartbeat and chest discomfort, to rule out cardiac symptoms when uncertain, and to seek medical advice if severe or new."
+  },
+  {
+    "corpus_id": "240",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? For this plan, it helps to water the balcony plants, also trim yellow leaves, and remember to move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "241",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? This situation should focus on repeated fever with vomiting, and it is reasonable to monitor mental status, urine output, and dehydration signs and seek pediatric care promptly."
+  },
+  {
+    "corpus_id": "242",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? A practical approach is to revise the resume project description, then highlight achievements and keywords, and finally adjust the target job position."
+  },
+  {
+    "corpus_id": "243",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? From a medical perspective, chest tightness with sweating is an important clue; you should consider possible cardiac risk, then seek urgent medical evaluation."
+  },
+  {
+    "corpus_id": "244",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? You could start by plan a weekend camping route, continue to check campsite parking availability, and later prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "245",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? The key medical points are to recognize blood pressure repeatedly above 150/95 mmHg, to measure blood pressure regularly, and to bring the blood pressure record to follow-up."
+  },
+  {
+    "corpus_id": "246",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? For this plan, it helps to compare short-term fund performance, also review recent net value changes, and remember to control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "247",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? This situation should focus on black stool with dizziness and weakness, and it is reasonable to watch for gastrointestinal bleeding and go to emergency care or gastroenterology."
+  },
+  {
+    "corpus_id": "248",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? A practical approach is to organize a movie watchlist, then choose comedy or mystery films, and finally buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "249",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? From a medical perspective, shortness of breath after cough and fever is an important clue; you should evaluate lung infection and oxygen risk, then visit respiratory clinic or emergency care."
+  },
+  {
+    "corpus_id": "250",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? You could start by clean the kitchen storage shelves, continue to sort seasoning bottles by category, and later replace old food containers."
+  },
+  {
+    "corpus_id": "251",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? The key medical points are to recognize palpitations and hand tremor, to review thyroid function and medication dose, and to follow up with endocrinology."
+  },
+  {
+    "corpus_id": "252",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? For this plan, it helps to choose a phone case color, also compare screen protector prices, and remember to order accessories during a discount."
+  },
+  {
+    "corpus_id": "253",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? This situation should focus on right lower abdominal pain with fever, and it is reasonable to consider appendicitis or abdominal infection and seek urgent surgical evaluation."
+  },
+  {
+    "corpus_id": "254",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? A practical approach is to book a train ticket for the holiday, then check hotel cancellation rules, and finally pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "255",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? From a medical perspective, post-meal blood sugar above 11.1 mmol/L is an important clue; you should review diet, medication, and glucose records, then consult an endocrinologist."
+  },
+  {
+    "corpus_id": "256",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? You could start by practice a guitar chord progression, continue to record a short melody, and later adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "257",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? The key medical points are to recognize facial swelling and wheezing after seafood, to consider a serious allergic reaction, and to seek emergency care immediately."
+  },
+  {
+    "corpus_id": "258",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? For this plan, it helps to write a monthly reading plan, also select two history books, and remember to summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "259",
+    "content": "I have toothache with facial swelling and fever. What is important medically? This situation should focus on toothache with facial swelling and fever, and it is reasonable to assess risk of spreading infection and see a dentist or oral surgery clinic quickly."
+  },
+  {
+    "corpus_id": "260",
+    "content": "I have toothache with facial swelling and fever. What is important medically? A practical approach is to water the balcony plants, then trim yellow leaves, and finally move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "261",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? From a medical perspective, slurred speech and one-sided weakness is an important clue; you should suspect acute stroke, then call emergency services immediately."
+  },
+  {
+    "corpus_id": "262",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? You could start by revise the resume project description, continue to highlight achievements and keywords, and later adjust the target job position."
+  },
+  {
+    "corpus_id": "263",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? The key medical points are to recognize asthma symptoms are worse, to increased inhaler use, and to seek medical review for control adjustment."
+  },
+  {
+    "corpus_id": "264",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? For this plan, it helps to plan a weekend camping route, also check campsite parking availability, and remember to prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "265",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? This situation should focus on abdominal pain and vaginal bleeding, and it is reasonable to possible pregnancy-related emergency and contact obstetric care immediately."
+  },
+  {
+    "corpus_id": "266",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? A practical approach is to compare short-term fund performance, then review recent net value changes, and finally control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "267",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? From a medical perspective, severe flank pain and blood in urine is an important clue; you should consider kidney stone or urinary tract problem, then seek urology or emergency evaluation."
+  },
+  {
+    "corpus_id": "268",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? You could start by organize a movie watchlist, continue to choose comedy or mystery films, and later buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "269",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? The key medical points are to recognize red swollen wound, to painful and warm, and to assess for skin infection."
+  },
+  {
+    "corpus_id": "270",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? For this plan, it helps to clean the kitchen storage shelves, also sort seasoning bottles by category, and remember to replace old food containers."
+  },
+  {
+    "corpus_id": "271",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? This situation should focus on diarrhea with dizziness, and it is reasonable to very little urination and evaluate dehydration and fluid replacement."
+  },
+  {
+    "corpus_id": "272",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? A practical approach is to choose a phone case color, then compare screen protector prices, and finally order accessories during a discount."
+  },
+  {
+    "corpus_id": "273",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? From a medical perspective, new severe headache with blurred vision is an important clue; you should rule out dangerous headache causes, then seek prompt medical assessment."
+  },
+  {
+    "corpus_id": "274",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? You could start by book a train ticket for the holiday, continue to check hotel cancellation rules, and later pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "275",
+    "content": "My child has ear pain and fever at night. What is the right response? The key medical points are to recognize ear pain and fever, to monitor hearing, discharge, and pain severity, and to arrange pediatric or ENT evaluation."
+  },
+  {
+    "corpus_id": "276",
+    "content": "My child has ear pain and fever at night. What is the right response? For this plan, it helps to practice a guitar chord progression, also record a short melody, and remember to adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "277",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? This situation should focus on tired, pale, and short of breath, and it is reasonable to check blood count and iron status and discuss anemia evaluation with a clinician."
+  },
+  {
+    "corpus_id": "278",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? A practical approach is to write a monthly reading plan, then select two history books, and finally summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "279",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? From a medical perspective, rash after starting a new antibiotic is an important clue; you should consider medication allergy, then contact the prescribing clinician."
+  },
+  {
+    "corpus_id": "280",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? You could start by water the balcony plants, continue to trim yellow leaves, and later move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "281",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? The key medical points are to recognize yellow eyes and dark urine, to evaluate possible liver or bile duct disease, and to seek medical testing promptly."
+  },
+  {
+    "corpus_id": "282",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? For this plan, it helps to revise the resume project description, also highlight achievements and keywords, and remember to adjust the target job position."
+  },
+  {
+    "corpus_id": "283",
+    "content": "I have burning urination and lower abdominal pain. What is likely? This situation should focus on burning urination and lower abdominal pain, and it is reasonable to consider urinary tract infection and get urine testing and medical advice."
+  },
+  {
+    "corpus_id": "284",
+    "content": "I have burning urination and lower abdominal pain. What is likely? A practical approach is to plan a weekend camping route, then check campsite parking availability, and finally prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "285",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? From a medical perspective, back pain shooting down the leg is an important clue; you should watch for weakness or numbness, then seek evaluation if symptoms progress."
+  },
+  {
+    "corpus_id": "286",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? You could start by compare short-term fund performance, continue to review recent net value changes, and later control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "287",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? The key medical points are to recognize painful eye with blurry vision, to possible eye emergency, and to see ophthalmology urgently."
+  },
+  {
+    "corpus_id": "288",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? For this plan, it helps to organize a movie watchlist, also choose comedy or mystery films, and remember to buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "289",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? This situation should focus on newborn feeding poorly, and it is reasonable to unusually sleepy and seek urgent pediatric assessment."
+  },
+  {
+    "corpus_id": "290",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? A practical approach is to clean the kitchen storage shelves, then sort seasoning bottles by category, and finally replace old food containers."
+  },
+  {
+    "corpus_id": "291",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? From a medical perspective, fever with stiff neck is an important clue; you should severe headache, then urgent evaluation for meningitis risk."
+  },
+  {
+    "corpus_id": "292",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? You could start by choose a phone case color, continue to compare screen protector prices, and later order accessories during a discount."
+  },
+  {
+    "corpus_id": "293",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? The key medical points are to recognize swollen painful warm calf, to consider deep vein thrombosis, and to seek prompt medical evaluation."
+  },
+  {
+    "corpus_id": "294",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? For this plan, it helps to book a train ticket for the holiday, also check hotel cancellation rules, and remember to pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "295",
+    "content": "I burned my hand and blisters appeared. How should I handle it? This situation should focus on hand burn with blisters, and it is reasonable to cool the burn and protect the skin and seek care if large or severe."
+  },
+  {
+    "corpus_id": "296",
+    "content": "I burned my hand and blisters appeared. How should I handle it? A practical approach is to practice a guitar chord progression, then record a short melody, and finally adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "297",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? From a medical perspective, vomiting and diarrhea after leftovers is an important clue; you should monitor hydration and fever, then seek care if severe or persistent."
+  },
+  {
+    "corpus_id": "298",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? You could start by write a monthly reading plan, continue to select two history books, and later summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "299",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? The key medical points are to recognize rapid heartbeat and chest discomfort, to rule out cardiac symptoms when uncertain, and to seek medical advice if severe or new."
+  },
+  {
+    "corpus_id": "300",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? For this plan, it helps to water the balcony plants, also trim yellow leaves, and remember to move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "301",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? This situation should focus on repeated fever with vomiting, and it is reasonable to monitor mental status, urine output, and dehydration signs and seek pediatric care promptly."
+  },
+  {
+    "corpus_id": "302",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? A practical approach is to revise the resume project description, then highlight achievements and keywords, and finally adjust the target job position."
+  },
+  {
+    "corpus_id": "303",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? From a medical perspective, chest tightness with sweating is an important clue; you should consider possible cardiac risk, then seek urgent medical evaluation."
+  },
+  {
+    "corpus_id": "304",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? You could start by plan a weekend camping route, continue to check campsite parking availability, and later prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "305",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? The key medical points are to recognize blood pressure repeatedly above 150/95 mmHg, to measure blood pressure regularly, and to bring the blood pressure record to follow-up."
+  },
+  {
+    "corpus_id": "306",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? For this plan, it helps to compare short-term fund performance, also review recent net value changes, and remember to control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "307",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? This situation should focus on black stool with dizziness and weakness, and it is reasonable to watch for gastrointestinal bleeding and go to emergency care or gastroenterology."
+  },
+  {
+    "corpus_id": "308",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? A practical approach is to organize a movie watchlist, then choose comedy or mystery films, and finally buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "309",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? From a medical perspective, shortness of breath after cough and fever is an important clue; you should evaluate lung infection and oxygen risk, then visit respiratory clinic or emergency care."
+  },
+  {
+    "corpus_id": "310",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? You could start by clean the kitchen storage shelves, continue to sort seasoning bottles by category, and later replace old food containers."
+  },
+  {
+    "corpus_id": "311",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? The key medical points are to recognize palpitations and hand tremor, to review thyroid function and medication dose, and to follow up with endocrinology."
+  },
+  {
+    "corpus_id": "312",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? For this plan, it helps to choose a phone case color, also compare screen protector prices, and remember to order accessories during a discount."
+  },
+  {
+    "corpus_id": "313",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? This situation should focus on right lower abdominal pain with fever, and it is reasonable to consider appendicitis or abdominal infection and seek urgent surgical evaluation."
+  },
+  {
+    "corpus_id": "314",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? A practical approach is to book a train ticket for the holiday, then check hotel cancellation rules, and finally pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "315",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? From a medical perspective, post-meal blood sugar above 11.1 mmol/L is an important clue; you should review diet, medication, and glucose records, then consult an endocrinologist."
+  },
+  {
+    "corpus_id": "316",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? You could start by practice a guitar chord progression, continue to record a short melody, and later adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "317",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? The key medical points are to recognize facial swelling and wheezing after seafood, to consider a serious allergic reaction, and to seek emergency care immediately."
+  },
+  {
+    "corpus_id": "318",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? For this plan, it helps to write a monthly reading plan, also select two history books, and remember to summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "319",
+    "content": "I have toothache with facial swelling and fever. What is important medically? This situation should focus on toothache with facial swelling and fever, and it is reasonable to assess risk of spreading infection and see a dentist or oral surgery clinic quickly."
+  },
+  {
+    "corpus_id": "320",
+    "content": "I have toothache with facial swelling and fever. What is important medically? A practical approach is to water the balcony plants, then trim yellow leaves, and finally move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "321",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? From a medical perspective, slurred speech and one-sided weakness is an important clue; you should suspect acute stroke, then call emergency services immediately."
+  },
+  {
+    "corpus_id": "322",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? You could start by revise the resume project description, continue to highlight achievements and keywords, and later adjust the target job position."
+  },
+  {
+    "corpus_id": "323",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? The key medical points are to recognize asthma symptoms are worse, to increased inhaler use, and to seek medical review for control adjustment."
+  },
+  {
+    "corpus_id": "324",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? For this plan, it helps to plan a weekend camping route, also check campsite parking availability, and remember to prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "325",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? This situation should focus on abdominal pain and vaginal bleeding, and it is reasonable to possible pregnancy-related emergency and contact obstetric care immediately."
+  },
+  {
+    "corpus_id": "326",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? A practical approach is to compare short-term fund performance, then review recent net value changes, and finally control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "327",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? From a medical perspective, severe flank pain and blood in urine is an important clue; you should consider kidney stone or urinary tract problem, then seek urology or emergency evaluation."
+  },
+  {
+    "corpus_id": "328",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? You could start by organize a movie watchlist, continue to choose comedy or mystery films, and later buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "329",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? The key medical points are to recognize red swollen wound, to painful and warm, and to assess for skin infection."
+  },
+  {
+    "corpus_id": "330",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? For this plan, it helps to clean the kitchen storage shelves, also sort seasoning bottles by category, and remember to replace old food containers."
+  },
+  {
+    "corpus_id": "331",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? This situation should focus on diarrhea with dizziness, and it is reasonable to very little urination and evaluate dehydration and fluid replacement."
+  },
+  {
+    "corpus_id": "332",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? A practical approach is to choose a phone case color, then compare screen protector prices, and finally order accessories during a discount."
+  },
+  {
+    "corpus_id": "333",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? From a medical perspective, new severe headache with blurred vision is an important clue; you should rule out dangerous headache causes, then seek prompt medical assessment."
+  },
+  {
+    "corpus_id": "334",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? You could start by book a train ticket for the holiday, continue to check hotel cancellation rules, and later pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "335",
+    "content": "My child has ear pain and fever at night. What is the right response? The key medical points are to recognize ear pain and fever, to monitor hearing, discharge, and pain severity, and to arrange pediatric or ENT evaluation."
+  },
+  {
+    "corpus_id": "336",
+    "content": "My child has ear pain and fever at night. What is the right response? For this plan, it helps to practice a guitar chord progression, also record a short melody, and remember to adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "337",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? This situation should focus on tired, pale, and short of breath, and it is reasonable to check blood count and iron status and discuss anemia evaluation with a clinician."
+  },
+  {
+    "corpus_id": "338",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? A practical approach is to write a monthly reading plan, then select two history books, and finally summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "339",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? From a medical perspective, rash after starting a new antibiotic is an important clue; you should consider medication allergy, then contact the prescribing clinician."
+  },
+  {
+    "corpus_id": "340",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? You could start by water the balcony plants, continue to trim yellow leaves, and later move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "341",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? The key medical points are to recognize yellow eyes and dark urine, to evaluate possible liver or bile duct disease, and to seek medical testing promptly."
+  },
+  {
+    "corpus_id": "342",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? For this plan, it helps to revise the resume project description, also highlight achievements and keywords, and remember to adjust the target job position."
+  },
+  {
+    "corpus_id": "343",
+    "content": "I have burning urination and lower abdominal pain. What is likely? This situation should focus on burning urination and lower abdominal pain, and it is reasonable to consider urinary tract infection and get urine testing and medical advice."
+  },
+  {
+    "corpus_id": "344",
+    "content": "I have burning urination and lower abdominal pain. What is likely? A practical approach is to plan a weekend camping route, then check campsite parking availability, and finally prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "345",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? From a medical perspective, back pain shooting down the leg is an important clue; you should watch for weakness or numbness, then seek evaluation if symptoms progress."
+  },
+  {
+    "corpus_id": "346",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? You could start by compare short-term fund performance, continue to review recent net value changes, and later control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "347",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? The key medical points are to recognize painful eye with blurry vision, to possible eye emergency, and to see ophthalmology urgently."
+  },
+  {
+    "corpus_id": "348",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? For this plan, it helps to organize a movie watchlist, also choose comedy or mystery films, and remember to buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "349",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? This situation should focus on newborn feeding poorly, and it is reasonable to unusually sleepy and seek urgent pediatric assessment."
+  },
+  {
+    "corpus_id": "350",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? A practical approach is to clean the kitchen storage shelves, then sort seasoning bottles by category, and finally replace old food containers."
+  },
+  {
+    "corpus_id": "351",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? From a medical perspective, fever with stiff neck is an important clue; you should severe headache, then urgent evaluation for meningitis risk."
+  },
+  {
+    "corpus_id": "352",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? You could start by choose a phone case color, continue to compare screen protector prices, and later order accessories during a discount."
+  },
+  {
+    "corpus_id": "353",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? The key medical points are to recognize swollen painful warm calf, to consider deep vein thrombosis, and to seek prompt medical evaluation."
+  },
+  {
+    "corpus_id": "354",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? For this plan, it helps to book a train ticket for the holiday, also check hotel cancellation rules, and remember to pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "355",
+    "content": "I burned my hand and blisters appeared. How should I handle it? This situation should focus on hand burn with blisters, and it is reasonable to cool the burn and protect the skin and seek care if large or severe."
+  },
+  {
+    "corpus_id": "356",
+    "content": "I burned my hand and blisters appeared. How should I handle it? A practical approach is to practice a guitar chord progression, then record a short melody, and finally adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "357",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? From a medical perspective, vomiting and diarrhea after leftovers is an important clue; you should monitor hydration and fever, then seek care if severe or persistent."
+  },
+  {
+    "corpus_id": "358",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? You could start by write a monthly reading plan, continue to select two history books, and later summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "359",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? The key medical points are to recognize rapid heartbeat and chest discomfort, to rule out cardiac symptoms when uncertain, and to seek medical advice if severe or new."
+  },
+  {
+    "corpus_id": "360",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? For this plan, it helps to water the balcony plants, also trim yellow leaves, and remember to move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "361",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? This situation should focus on repeated fever with vomiting, and it is reasonable to monitor mental status, urine output, and dehydration signs and seek pediatric care promptly."
+  },
+  {
+    "corpus_id": "362",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? A practical approach is to revise the resume project description, then highlight achievements and keywords, and finally adjust the target job position."
+  },
+  {
+    "corpus_id": "363",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? From a medical perspective, chest tightness with sweating is an important clue; you should consider possible cardiac risk, then seek urgent medical evaluation."
+  },
+  {
+    "corpus_id": "364",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? You could start by plan a weekend camping route, continue to check campsite parking availability, and later prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "365",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? The key medical points are to recognize blood pressure repeatedly above 150/95 mmHg, to measure blood pressure regularly, and to bring the blood pressure record to follow-up."
+  },
+  {
+    "corpus_id": "366",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? For this plan, it helps to compare short-term fund performance, also review recent net value changes, and remember to control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "367",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? This situation should focus on black stool with dizziness and weakness, and it is reasonable to watch for gastrointestinal bleeding and go to emergency care or gastroenterology."
+  },
+  {
+    "corpus_id": "368",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? A practical approach is to organize a movie watchlist, then choose comedy or mystery films, and finally buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "369",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? From a medical perspective, shortness of breath after cough and fever is an important clue; you should evaluate lung infection and oxygen risk, then visit respiratory clinic or emergency care."
+  },
+  {
+    "corpus_id": "370",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? You could start by clean the kitchen storage shelves, continue to sort seasoning bottles by category, and later replace old food containers."
+  },
+  {
+    "corpus_id": "371",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? The key medical points are to recognize palpitations and hand tremor, to review thyroid function and medication dose, and to follow up with endocrinology."
+  },
+  {
+    "corpus_id": "372",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? For this plan, it helps to choose a phone case color, also compare screen protector prices, and remember to order accessories during a discount."
+  },
+  {
+    "corpus_id": "373",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? This situation should focus on right lower abdominal pain with fever, and it is reasonable to consider appendicitis or abdominal infection and seek urgent surgical evaluation."
+  },
+  {
+    "corpus_id": "374",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? A practical approach is to book a train ticket for the holiday, then check hotel cancellation rules, and finally pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "375",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? From a medical perspective, post-meal blood sugar above 11.1 mmol/L is an important clue; you should review diet, medication, and glucose records, then consult an endocrinologist."
+  },
+  {
+    "corpus_id": "376",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? You could start by practice a guitar chord progression, continue to record a short melody, and later adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "377",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? The key medical points are to recognize facial swelling and wheezing after seafood, to consider a serious allergic reaction, and to seek emergency care immediately."
+  },
+  {
+    "corpus_id": "378",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? For this plan, it helps to write a monthly reading plan, also select two history books, and remember to summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "379",
+    "content": "I have toothache with facial swelling and fever. What is important medically? This situation should focus on toothache with facial swelling and fever, and it is reasonable to assess risk of spreading infection and see a dentist or oral surgery clinic quickly."
+  },
+  {
+    "corpus_id": "380",
+    "content": "I have toothache with facial swelling and fever. What is important medically? A practical approach is to water the balcony plants, then trim yellow leaves, and finally move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "381",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? From a medical perspective, slurred speech and one-sided weakness is an important clue; you should suspect acute stroke, then call emergency services immediately."
+  },
+  {
+    "corpus_id": "382",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? You could start by revise the resume project description, continue to highlight achievements and keywords, and later adjust the target job position."
+  },
+  {
+    "corpus_id": "383",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? The key medical points are to recognize asthma symptoms are worse, to increased inhaler use, and to seek medical review for control adjustment."
+  },
+  {
+    "corpus_id": "384",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? For this plan, it helps to plan a weekend camping route, also check campsite parking availability, and remember to prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "385",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? This situation should focus on abdominal pain and vaginal bleeding, and it is reasonable to possible pregnancy-related emergency and contact obstetric care immediately."
+  },
+  {
+    "corpus_id": "386",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? A practical approach is to compare short-term fund performance, then review recent net value changes, and finally control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "387",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? From a medical perspective, severe flank pain and blood in urine is an important clue; you should consider kidney stone or urinary tract problem, then seek urology or emergency evaluation."
+  },
+  {
+    "corpus_id": "388",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? You could start by organize a movie watchlist, continue to choose comedy or mystery films, and later buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "389",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? The key medical points are to recognize red swollen wound, to painful and warm, and to assess for skin infection."
+  },
+  {
+    "corpus_id": "390",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? For this plan, it helps to clean the kitchen storage shelves, also sort seasoning bottles by category, and remember to replace old food containers."
+  },
+  {
+    "corpus_id": "391",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? This situation should focus on diarrhea with dizziness, and it is reasonable to very little urination and evaluate dehydration and fluid replacement."
+  },
+  {
+    "corpus_id": "392",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? A practical approach is to choose a phone case color, then compare screen protector prices, and finally order accessories during a discount."
+  },
+  {
+    "corpus_id": "393",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? From a medical perspective, new severe headache with blurred vision is an important clue; you should rule out dangerous headache causes, then seek prompt medical assessment."
+  },
+  {
+    "corpus_id": "394",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? You could start by book a train ticket for the holiday, continue to check hotel cancellation rules, and later pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "395",
+    "content": "My child has ear pain and fever at night. What is the right response? The key medical points are to recognize ear pain and fever, to monitor hearing, discharge, and pain severity, and to arrange pediatric or ENT evaluation."
+  },
+  {
+    "corpus_id": "396",
+    "content": "My child has ear pain and fever at night. What is the right response? For this plan, it helps to practice a guitar chord progression, also record a short melody, and remember to adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "397",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? This situation should focus on tired, pale, and short of breath, and it is reasonable to check blood count and iron status and discuss anemia evaluation with a clinician."
+  },
+  {
+    "corpus_id": "398",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? A practical approach is to write a monthly reading plan, then select two history books, and finally summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "399",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? From a medical perspective, rash after starting a new antibiotic is an important clue; you should consider medication allergy, then contact the prescribing clinician."
+  },
+  {
+    "corpus_id": "400",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? You could start by water the balcony plants, continue to trim yellow leaves, and later move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "401",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? The key medical points are to recognize yellow eyes and dark urine, to evaluate possible liver or bile duct disease, and to seek medical testing promptly."
+  },
+  {
+    "corpus_id": "402",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? For this plan, it helps to revise the resume project description, also highlight achievements and keywords, and remember to adjust the target job position."
+  },
+  {
+    "corpus_id": "403",
+    "content": "I have burning urination and lower abdominal pain. What is likely? This situation should focus on burning urination and lower abdominal pain, and it is reasonable to consider urinary tract infection and get urine testing and medical advice."
+  },
+  {
+    "corpus_id": "404",
+    "content": "I have burning urination and lower abdominal pain. What is likely? A practical approach is to plan a weekend camping route, then check campsite parking availability, and finally prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "405",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? From a medical perspective, back pain shooting down the leg is an important clue; you should watch for weakness or numbness, then seek evaluation if symptoms progress."
+  },
+  {
+    "corpus_id": "406",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? You could start by compare short-term fund performance, continue to review recent net value changes, and later control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "407",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? The key medical points are to recognize painful eye with blurry vision, to possible eye emergency, and to see ophthalmology urgently."
+  },
+  {
+    "corpus_id": "408",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? For this plan, it helps to organize a movie watchlist, also choose comedy or mystery films, and remember to buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "409",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? This situation should focus on newborn feeding poorly, and it is reasonable to unusually sleepy and seek urgent pediatric assessment."
+  },
+  {
+    "corpus_id": "410",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? A practical approach is to clean the kitchen storage shelves, then sort seasoning bottles by category, and finally replace old food containers."
+  },
+  {
+    "corpus_id": "411",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? From a medical perspective, fever with stiff neck is an important clue; you should severe headache, then urgent evaluation for meningitis risk."
+  },
+  {
+    "corpus_id": "412",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? You could start by choose a phone case color, continue to compare screen protector prices, and later order accessories during a discount."
+  },
+  {
+    "corpus_id": "413",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? The key medical points are to recognize swollen painful warm calf, to consider deep vein thrombosis, and to seek prompt medical evaluation."
+  },
+  {
+    "corpus_id": "414",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? For this plan, it helps to book a train ticket for the holiday, also check hotel cancellation rules, and remember to pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "415",
+    "content": "I burned my hand and blisters appeared. How should I handle it? This situation should focus on hand burn with blisters, and it is reasonable to cool the burn and protect the skin and seek care if large or severe."
+  },
+  {
+    "corpus_id": "416",
+    "content": "I burned my hand and blisters appeared. How should I handle it? A practical approach is to practice a guitar chord progression, then record a short melody, and finally adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "417",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? From a medical perspective, vomiting and diarrhea after leftovers is an important clue; you should monitor hydration and fever, then seek care if severe or persistent."
+  },
+  {
+    "corpus_id": "418",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? You could start by write a monthly reading plan, continue to select two history books, and later summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "419",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? The key medical points are to recognize rapid heartbeat and chest discomfort, to rule out cardiac symptoms when uncertain, and to seek medical advice if severe or new."
+  },
+  {
+    "corpus_id": "420",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? For this plan, it helps to water the balcony plants, also trim yellow leaves, and remember to move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "421",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? This situation should focus on repeated fever with vomiting, and it is reasonable to monitor mental status, urine output, and dehydration signs and seek pediatric care promptly."
+  },
+  {
+    "corpus_id": "422",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? A practical approach is to revise the resume project description, then highlight achievements and keywords, and finally adjust the target job position."
+  },
+  {
+    "corpus_id": "423",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? From a medical perspective, chest tightness with sweating is an important clue; you should consider possible cardiac risk, then seek urgent medical evaluation."
+  },
+  {
+    "corpus_id": "424",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? You could start by plan a weekend camping route, continue to check campsite parking availability, and later prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "425",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? The key medical points are to recognize blood pressure repeatedly above 150/95 mmHg, to measure blood pressure regularly, and to bring the blood pressure record to follow-up."
+  },
+  {
+    "corpus_id": "426",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? For this plan, it helps to compare short-term fund performance, also review recent net value changes, and remember to control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "427",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? This situation should focus on black stool with dizziness and weakness, and it is reasonable to watch for gastrointestinal bleeding and go to emergency care or gastroenterology."
+  },
+  {
+    "corpus_id": "428",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? A practical approach is to organize a movie watchlist, then choose comedy or mystery films, and finally buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "429",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? From a medical perspective, shortness of breath after cough and fever is an important clue; you should evaluate lung infection and oxygen risk, then visit respiratory clinic or emergency care."
+  },
+  {
+    "corpus_id": "430",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? You could start by clean the kitchen storage shelves, continue to sort seasoning bottles by category, and later replace old food containers."
+  },
+  {
+    "corpus_id": "431",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? The key medical points are to recognize palpitations and hand tremor, to review thyroid function and medication dose, and to follow up with endocrinology."
+  },
+  {
+    "corpus_id": "432",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? For this plan, it helps to choose a phone case color, also compare screen protector prices, and remember to order accessories during a discount."
+  },
+  {
+    "corpus_id": "433",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? This situation should focus on right lower abdominal pain with fever, and it is reasonable to consider appendicitis or abdominal infection and seek urgent surgical evaluation."
+  },
+  {
+    "corpus_id": "434",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? A practical approach is to book a train ticket for the holiday, then check hotel cancellation rules, and finally pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "435",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? From a medical perspective, post-meal blood sugar above 11.1 mmol/L is an important clue; you should review diet, medication, and glucose records, then consult an endocrinologist."
+  },
+  {
+    "corpus_id": "436",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? You could start by practice a guitar chord progression, continue to record a short melody, and later adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "437",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? The key medical points are to recognize facial swelling and wheezing after seafood, to consider a serious allergic reaction, and to seek emergency care immediately."
+  },
+  {
+    "corpus_id": "438",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? For this plan, it helps to write a monthly reading plan, also select two history books, and remember to summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "439",
+    "content": "I have toothache with facial swelling and fever. What is important medically? This situation should focus on toothache with facial swelling and fever, and it is reasonable to assess risk of spreading infection and see a dentist or oral surgery clinic quickly."
+  },
+  {
+    "corpus_id": "440",
+    "content": "I have toothache with facial swelling and fever. What is important medically? A practical approach is to water the balcony plants, then trim yellow leaves, and finally move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "441",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? From a medical perspective, slurred speech and one-sided weakness is an important clue; you should suspect acute stroke, then call emergency services immediately."
+  },
+  {
+    "corpus_id": "442",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? You could start by revise the resume project description, continue to highlight achievements and keywords, and later adjust the target job position."
+  },
+  {
+    "corpus_id": "443",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? The key medical points are to recognize asthma symptoms are worse, to increased inhaler use, and to seek medical review for control adjustment."
+  },
+  {
+    "corpus_id": "444",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? For this plan, it helps to plan a weekend camping route, also check campsite parking availability, and remember to prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "445",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? This situation should focus on abdominal pain and vaginal bleeding, and it is reasonable to possible pregnancy-related emergency and contact obstetric care immediately."
+  },
+  {
+    "corpus_id": "446",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? A practical approach is to compare short-term fund performance, then review recent net value changes, and finally control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "447",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? From a medical perspective, severe flank pain and blood in urine is an important clue; you should consider kidney stone or urinary tract problem, then seek urology or emergency evaluation."
+  },
+  {
+    "corpus_id": "448",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? You could start by organize a movie watchlist, continue to choose comedy or mystery films, and later buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "449",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? The key medical points are to recognize red swollen wound, to painful and warm, and to assess for skin infection."
+  },
+  {
+    "corpus_id": "450",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? For this plan, it helps to clean the kitchen storage shelves, also sort seasoning bottles by category, and remember to replace old food containers."
+  },
+  {
+    "corpus_id": "451",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? This situation should focus on diarrhea with dizziness, and it is reasonable to very little urination and evaluate dehydration and fluid replacement."
+  },
+  {
+    "corpus_id": "452",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? A practical approach is to choose a phone case color, then compare screen protector prices, and finally order accessories during a discount."
+  },
+  {
+    "corpus_id": "453",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? From a medical perspective, new severe headache with blurred vision is an important clue; you should rule out dangerous headache causes, then seek prompt medical assessment."
+  },
+  {
+    "corpus_id": "454",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? You could start by book a train ticket for the holiday, continue to check hotel cancellation rules, and later pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "455",
+    "content": "My child has ear pain and fever at night. What is the right response? The key medical points are to recognize ear pain and fever, to monitor hearing, discharge, and pain severity, and to arrange pediatric or ENT evaluation."
+  },
+  {
+    "corpus_id": "456",
+    "content": "My child has ear pain and fever at night. What is the right response? For this plan, it helps to practice a guitar chord progression, also record a short melody, and remember to adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "457",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? This situation should focus on tired, pale, and short of breath, and it is reasonable to check blood count and iron status and discuss anemia evaluation with a clinician."
+  },
+  {
+    "corpus_id": "458",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? A practical approach is to write a monthly reading plan, then select two history books, and finally summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "459",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? From a medical perspective, rash after starting a new antibiotic is an important clue; you should consider medication allergy, then contact the prescribing clinician."
+  },
+  {
+    "corpus_id": "460",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? You could start by water the balcony plants, continue to trim yellow leaves, and later move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "461",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? The key medical points are to recognize yellow eyes and dark urine, to evaluate possible liver or bile duct disease, and to seek medical testing promptly."
+  },
+  {
+    "corpus_id": "462",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? For this plan, it helps to revise the resume project description, also highlight achievements and keywords, and remember to adjust the target job position."
+  },
+  {
+    "corpus_id": "463",
+    "content": "I have burning urination and lower abdominal pain. What is likely? This situation should focus on burning urination and lower abdominal pain, and it is reasonable to consider urinary tract infection and get urine testing and medical advice."
+  },
+  {
+    "corpus_id": "464",
+    "content": "I have burning urination and lower abdominal pain. What is likely? A practical approach is to plan a weekend camping route, then check campsite parking availability, and finally prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "465",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? From a medical perspective, back pain shooting down the leg is an important clue; you should watch for weakness or numbness, then seek evaluation if symptoms progress."
+  },
+  {
+    "corpus_id": "466",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? You could start by compare short-term fund performance, continue to review recent net value changes, and later control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "467",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? The key medical points are to recognize painful eye with blurry vision, to possible eye emergency, and to see ophthalmology urgently."
+  },
+  {
+    "corpus_id": "468",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? For this plan, it helps to organize a movie watchlist, also choose comedy or mystery films, and remember to buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "469",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? This situation should focus on newborn feeding poorly, and it is reasonable to unusually sleepy and seek urgent pediatric assessment."
+  },
+  {
+    "corpus_id": "470",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? A practical approach is to clean the kitchen storage shelves, then sort seasoning bottles by category, and finally replace old food containers."
+  },
+  {
+    "corpus_id": "471",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? From a medical perspective, fever with stiff neck is an important clue; you should severe headache, then urgent evaluation for meningitis risk."
+  },
+  {
+    "corpus_id": "472",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? You could start by choose a phone case color, continue to compare screen protector prices, and later order accessories during a discount."
+  },
+  {
+    "corpus_id": "473",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? The key medical points are to recognize swollen painful warm calf, to consider deep vein thrombosis, and to seek prompt medical evaluation."
+  },
+  {
+    "corpus_id": "474",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? For this plan, it helps to book a train ticket for the holiday, also check hotel cancellation rules, and remember to pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "475",
+    "content": "I burned my hand and blisters appeared. How should I handle it? This situation should focus on hand burn with blisters, and it is reasonable to cool the burn and protect the skin and seek care if large or severe."
+  },
+  {
+    "corpus_id": "476",
+    "content": "I burned my hand and blisters appeared. How should I handle it? A practical approach is to practice a guitar chord progression, then record a short melody, and finally adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "477",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? From a medical perspective, vomiting and diarrhea after leftovers is an important clue; you should monitor hydration and fever, then seek care if severe or persistent."
+  },
+  {
+    "corpus_id": "478",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? You could start by write a monthly reading plan, continue to select two history books, and later summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "479",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? The key medical points are to recognize rapid heartbeat and chest discomfort, to rule out cardiac symptoms when uncertain, and to seek medical advice if severe or new."
+  },
+  {
+    "corpus_id": "480",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? For this plan, it helps to water the balcony plants, also trim yellow leaves, and remember to move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "481",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? This situation should focus on repeated fever with vomiting, and it is reasonable to monitor mental status, urine output, and dehydration signs and seek pediatric care promptly."
+  },
+  {
+    "corpus_id": "482",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? A practical approach is to revise the resume project description, then highlight achievements and keywords, and finally adjust the target job position."
+  },
+  {
+    "corpus_id": "483",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? From a medical perspective, chest tightness with sweating is an important clue; you should consider possible cardiac risk, then seek urgent medical evaluation."
+  },
+  {
+    "corpus_id": "484",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? You could start by plan a weekend camping route, continue to check campsite parking availability, and later prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "485",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? The key medical points are to recognize blood pressure repeatedly above 150/95 mmHg, to measure blood pressure regularly, and to bring the blood pressure record to follow-up."
+  },
+  {
+    "corpus_id": "486",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? For this plan, it helps to compare short-term fund performance, also review recent net value changes, and remember to control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "487",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? This situation should focus on black stool with dizziness and weakness, and it is reasonable to watch for gastrointestinal bleeding and go to emergency care or gastroenterology."
+  },
+  {
+    "corpus_id": "488",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? A practical approach is to organize a movie watchlist, then choose comedy or mystery films, and finally buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "489",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? From a medical perspective, shortness of breath after cough and fever is an important clue; you should evaluate lung infection and oxygen risk, then visit respiratory clinic or emergency care."
+  },
+  {
+    "corpus_id": "490",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? You could start by clean the kitchen storage shelves, continue to sort seasoning bottles by category, and later replace old food containers."
+  },
+  {
+    "corpus_id": "491",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? The key medical points are to recognize palpitations and hand tremor, to review thyroid function and medication dose, and to follow up with endocrinology."
+  },
+  {
+    "corpus_id": "492",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? For this plan, it helps to choose a phone case color, also compare screen protector prices, and remember to order accessories during a discount."
+  },
+  {
+    "corpus_id": "493",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? This situation should focus on right lower abdominal pain with fever, and it is reasonable to consider appendicitis or abdominal infection and seek urgent surgical evaluation."
+  },
+  {
+    "corpus_id": "494",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? A practical approach is to book a train ticket for the holiday, then check hotel cancellation rules, and finally pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "495",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? From a medical perspective, post-meal blood sugar above 11.1 mmol/L is an important clue; you should review diet, medication, and glucose records, then consult an endocrinologist."
+  },
+  {
+    "corpus_id": "496",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? You could start by practice a guitar chord progression, continue to record a short melody, and later adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "497",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? The key medical points are to recognize facial swelling and wheezing after seafood, to consider a serious allergic reaction, and to seek emergency care immediately."
+  },
+  {
+    "corpus_id": "498",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? For this plan, it helps to write a monthly reading plan, also select two history books, and remember to summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "499",
+    "content": "I have toothache with facial swelling and fever. What is important medically? This situation should focus on toothache with facial swelling and fever, and it is reasonable to assess risk of spreading infection and see a dentist or oral surgery clinic quickly."
+  },
+  {
+    "corpus_id": "500",
+    "content": "I have toothache with facial swelling and fever. What is important medically? A practical approach is to water the balcony plants, then trim yellow leaves, and finally move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "501",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? From a medical perspective, slurred speech and one-sided weakness is an important clue; you should suspect acute stroke, then call emergency services immediately."
+  },
+  {
+    "corpus_id": "502",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? You could start by revise the resume project description, continue to highlight achievements and keywords, and later adjust the target job position."
+  },
+  {
+    "corpus_id": "503",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? The key medical points are to recognize asthma symptoms are worse, to increased inhaler use, and to seek medical review for control adjustment."
+  },
+  {
+    "corpus_id": "504",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? For this plan, it helps to plan a weekend camping route, also check campsite parking availability, and remember to prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "505",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? This situation should focus on abdominal pain and vaginal bleeding, and it is reasonable to possible pregnancy-related emergency and contact obstetric care immediately."
+  },
+  {
+    "corpus_id": "506",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? A practical approach is to compare short-term fund performance, then review recent net value changes, and finally control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "507",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? From a medical perspective, severe flank pain and blood in urine is an important clue; you should consider kidney stone or urinary tract problem, then seek urology or emergency evaluation."
+  },
+  {
+    "corpus_id": "508",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? You could start by organize a movie watchlist, continue to choose comedy or mystery films, and later buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "509",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? The key medical points are to recognize red swollen wound, to painful and warm, and to assess for skin infection."
+  },
+  {
+    "corpus_id": "510",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? For this plan, it helps to clean the kitchen storage shelves, also sort seasoning bottles by category, and remember to replace old food containers."
+  },
+  {
+    "corpus_id": "511",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? This situation should focus on diarrhea with dizziness, and it is reasonable to very little urination and evaluate dehydration and fluid replacement."
+  },
+  {
+    "corpus_id": "512",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? A practical approach is to choose a phone case color, then compare screen protector prices, and finally order accessories during a discount."
+  },
+  {
+    "corpus_id": "513",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? From a medical perspective, new severe headache with blurred vision is an important clue; you should rule out dangerous headache causes, then seek prompt medical assessment."
+  },
+  {
+    "corpus_id": "514",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? You could start by book a train ticket for the holiday, continue to check hotel cancellation rules, and later pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "515",
+    "content": "My child has ear pain and fever at night. What is the right response? The key medical points are to recognize ear pain and fever, to monitor hearing, discharge, and pain severity, and to arrange pediatric or ENT evaluation."
+  },
+  {
+    "corpus_id": "516",
+    "content": "My child has ear pain and fever at night. What is the right response? For this plan, it helps to practice a guitar chord progression, also record a short melody, and remember to adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "517",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? This situation should focus on tired, pale, and short of breath, and it is reasonable to check blood count and iron status and discuss anemia evaluation with a clinician."
+  },
+  {
+    "corpus_id": "518",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? A practical approach is to write a monthly reading plan, then select two history books, and finally summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "519",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? From a medical perspective, rash after starting a new antibiotic is an important clue; you should consider medication allergy, then contact the prescribing clinician."
+  },
+  {
+    "corpus_id": "520",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? You could start by water the balcony plants, continue to trim yellow leaves, and later move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "521",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? The key medical points are to recognize yellow eyes and dark urine, to evaluate possible liver or bile duct disease, and to seek medical testing promptly."
+  },
+  {
+    "corpus_id": "522",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? For this plan, it helps to revise the resume project description, also highlight achievements and keywords, and remember to adjust the target job position."
+  },
+  {
+    "corpus_id": "523",
+    "content": "I have burning urination and lower abdominal pain. What is likely? This situation should focus on burning urination and lower abdominal pain, and it is reasonable to consider urinary tract infection and get urine testing and medical advice."
+  },
+  {
+    "corpus_id": "524",
+    "content": "I have burning urination and lower abdominal pain. What is likely? A practical approach is to plan a weekend camping route, then check campsite parking availability, and finally prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "525",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? From a medical perspective, back pain shooting down the leg is an important clue; you should watch for weakness or numbness, then seek evaluation if symptoms progress."
+  },
+  {
+    "corpus_id": "526",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? You could start by compare short-term fund performance, continue to review recent net value changes, and later control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "527",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? The key medical points are to recognize painful eye with blurry vision, to possible eye emergency, and to see ophthalmology urgently."
+  },
+  {
+    "corpus_id": "528",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? For this plan, it helps to organize a movie watchlist, also choose comedy or mystery films, and remember to buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "529",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? This situation should focus on newborn feeding poorly, and it is reasonable to unusually sleepy and seek urgent pediatric assessment."
+  },
+  {
+    "corpus_id": "530",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? A practical approach is to clean the kitchen storage shelves, then sort seasoning bottles by category, and finally replace old food containers."
+  },
+  {
+    "corpus_id": "531",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? From a medical perspective, fever with stiff neck is an important clue; you should severe headache, then urgent evaluation for meningitis risk."
+  },
+  {
+    "corpus_id": "532",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? You could start by choose a phone case color, continue to compare screen protector prices, and later order accessories during a discount."
+  },
+  {
+    "corpus_id": "533",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? The key medical points are to recognize swollen painful warm calf, to consider deep vein thrombosis, and to seek prompt medical evaluation."
+  },
+  {
+    "corpus_id": "534",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? For this plan, it helps to book a train ticket for the holiday, also check hotel cancellation rules, and remember to pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "535",
+    "content": "I burned my hand and blisters appeared. How should I handle it? This situation should focus on hand burn with blisters, and it is reasonable to cool the burn and protect the skin and seek care if large or severe."
+  },
+  {
+    "corpus_id": "536",
+    "content": "I burned my hand and blisters appeared. How should I handle it? A practical approach is to practice a guitar chord progression, then record a short melody, and finally adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "537",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? From a medical perspective, vomiting and diarrhea after leftovers is an important clue; you should monitor hydration and fever, then seek care if severe or persistent."
+  },
+  {
+    "corpus_id": "538",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? You could start by write a monthly reading plan, continue to select two history books, and later summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "539",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? The key medical points are to recognize rapid heartbeat and chest discomfort, to rule out cardiac symptoms when uncertain, and to seek medical advice if severe or new."
+  },
+  {
+    "corpus_id": "540",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? For this plan, it helps to water the balcony plants, also trim yellow leaves, and remember to move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "541",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? This situation should focus on repeated fever with vomiting, and it is reasonable to monitor mental status, urine output, and dehydration signs and seek pediatric care promptly."
+  },
+  {
+    "corpus_id": "542",
+    "content": "My child has a temperature of 39.5 C with repeated vomiting. What should I do? A practical approach is to revise the resume project description, then highlight achievements and keywords, and finally adjust the target job position."
+  },
+  {
+    "corpus_id": "543",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? From a medical perspective, chest tightness with sweating is an important clue; you should consider possible cardiac risk, then seek urgent medical evaluation."
+  },
+  {
+    "corpus_id": "544",
+    "content": "I have chest tightness and sweating after climbing stairs. Should I be worried? You could start by plan a weekend camping route, continue to check campsite parking availability, and later prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "545",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? The key medical points are to recognize blood pressure repeatedly above 150/95 mmHg, to measure blood pressure regularly, and to bring the blood pressure record to follow-up."
+  },
+  {
+    "corpus_id": "546",
+    "content": "A family member's blood pressure is repeatedly above 150/95 mmHg. What should we watch for? For this plan, it helps to compare short-term fund performance, also review recent net value changes, and remember to control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "547",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? This situation should focus on black stool with dizziness and weakness, and it is reasonable to watch for gastrointestinal bleeding and go to emergency care or gastroenterology."
+  },
+  {
+    "corpus_id": "548",
+    "content": "If someone has black stool with dizziness and weakness, what is the next step? A practical approach is to organize a movie watchlist, then choose comedy or mystery films, and finally buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "549",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? From a medical perspective, shortness of breath after cough and fever is an important clue; you should evaluate lung infection and oxygen risk, then visit respiratory clinic or emergency care."
+  },
+  {
+    "corpus_id": "550",
+    "content": "After coughing and fever, I now feel short of breath. Do I need care quickly? You could start by clean the kitchen storage shelves, continue to sort seasoning bottles by category, and later replace old food containers."
+  },
+  {
+    "corpus_id": "551",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? The key medical points are to recognize palpitations and hand tremor, to review thyroid function and medication dose, and to follow up with endocrinology."
+  },
+  {
+    "corpus_id": "552",
+    "content": "After taking medicine for hyperthyroidism, I have palpitations and hand tremor. What should I do? For this plan, it helps to choose a phone case color, also compare screen protector prices, and remember to order accessories during a discount."
+  },
+  {
+    "corpus_id": "553",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? This situation should focus on right lower abdominal pain with fever, and it is reasonable to consider appendicitis or abdominal infection and seek urgent surgical evaluation."
+  },
+  {
+    "corpus_id": "554",
+    "content": "I have severe right lower abdominal pain with fever. What should be considered? A practical approach is to book a train ticket for the holiday, then check hotel cancellation rules, and finally pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "555",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? From a medical perspective, post-meal blood sugar above 11.1 mmol/L is an important clue; you should review diet, medication, and glucose records, then consult an endocrinologist."
+  },
+  {
+    "corpus_id": "556",
+    "content": "My post-meal blood sugar is often above 11.1 mmol/L. What should I pay attention to? You could start by practice a guitar chord progression, continue to record a short melody, and later adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "557",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? The key medical points are to recognize facial swelling and wheezing after seafood, to consider a serious allergic reaction, and to seek emergency care immediately."
+  },
+  {
+    "corpus_id": "558",
+    "content": "I developed facial swelling and wheezing after eating seafood. What should I do? For this plan, it helps to write a monthly reading plan, also select two history books, and remember to summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "559",
+    "content": "I have toothache with facial swelling and fever. What is important medically? This situation should focus on toothache with facial swelling and fever, and it is reasonable to assess risk of spreading infection and see a dentist or oral surgery clinic quickly."
+  },
+  {
+    "corpus_id": "560",
+    "content": "I have toothache with facial swelling and fever. What is important medically? A practical approach is to water the balcony plants, then trim yellow leaves, and finally move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "561",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? From a medical perspective, slurred speech and one-sided weakness is an important clue; you should suspect acute stroke, then call emergency services immediately."
+  },
+  {
+    "corpus_id": "562",
+    "content": "An elderly person suddenly has slurred speech and one-sided weakness. What should we do? You could start by revise the resume project description, continue to highlight achievements and keywords, and later adjust the target job position."
+  },
+  {
+    "corpus_id": "563",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? The key medical points are to recognize asthma symptoms are worse, to increased inhaler use, and to seek medical review for control adjustment."
+  },
+  {
+    "corpus_id": "564",
+    "content": "My asthma symptoms are worse and I need the inhaler more often. What should I consider? For this plan, it helps to plan a weekend camping route, also check campsite parking availability, and remember to prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "565",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? This situation should focus on abdominal pain and vaginal bleeding, and it is reasonable to possible pregnancy-related emergency and contact obstetric care immediately."
+  },
+  {
+    "corpus_id": "566",
+    "content": "During pregnancy I have abdominal pain and vaginal bleeding. Is this urgent? A practical approach is to compare short-term fund performance, then review recent net value changes, and finally control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "567",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? From a medical perspective, severe flank pain and blood in urine is an important clue; you should consider kidney stone or urinary tract problem, then seek urology or emergency evaluation."
+  },
+  {
+    "corpus_id": "568",
+    "content": "I have severe flank pain and blood in urine. What might this suggest? You could start by organize a movie watchlist, continue to choose comedy or mystery films, and later buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "569",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? The key medical points are to recognize red swollen wound, to painful and warm, and to assess for skin infection."
+  },
+  {
+    "corpus_id": "570",
+    "content": "A red swollen wound is getting painful and warm. What should I watch for? For this plan, it helps to clean the kitchen storage shelves, also sort seasoning bottles by category, and remember to replace old food containers."
+  },
+  {
+    "corpus_id": "571",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? This situation should focus on diarrhea with dizziness, and it is reasonable to very little urination and evaluate dehydration and fluid replacement."
+  },
+  {
+    "corpus_id": "572",
+    "content": "After diarrhea for two days, I feel dizzy and urinate very little. What should I do? A practical approach is to choose a phone case color, then compare screen protector prices, and finally order accessories during a discount."
+  },
+  {
+    "corpus_id": "573",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? From a medical perspective, new severe headache with blurred vision is an important clue; you should rule out dangerous headache causes, then seek prompt medical assessment."
+  },
+  {
+    "corpus_id": "574",
+    "content": "I have a new severe headache with blurred vision. Is it just migraine? You could start by book a train ticket for the holiday, continue to check hotel cancellation rules, and later pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "575",
+    "content": "My child has ear pain and fever at night. What is the right response? The key medical points are to recognize ear pain and fever, to monitor hearing, discharge, and pain severity, and to arrange pediatric or ENT evaluation."
+  },
+  {
+    "corpus_id": "576",
+    "content": "My child has ear pain and fever at night. What is the right response? For this plan, it helps to practice a guitar chord progression, also record a short melody, and remember to adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "577",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? This situation should focus on tired, pale, and short of breath, and it is reasonable to check blood count and iron status and discuss anemia evaluation with a clinician."
+  },
+  {
+    "corpus_id": "578",
+    "content": "I feel tired, pale, and short of breath when walking. What tests may be needed? A practical approach is to write a monthly reading plan, then select two history books, and finally summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "579",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? From a medical perspective, rash after starting a new antibiotic is an important clue; you should consider medication allergy, then contact the prescribing clinician."
+  },
+  {
+    "corpus_id": "580",
+    "content": "A rash appeared after starting a new antibiotic. What should I do? You could start by water the balcony plants, continue to trim yellow leaves, and later move the pots to better sunlight."
+  },
+  {
+    "corpus_id": "581",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? The key medical points are to recognize yellow eyes and dark urine, to evaluate possible liver or bile duct disease, and to seek medical testing promptly."
+  },
+  {
+    "corpus_id": "582",
+    "content": "My eyes look yellow and urine is dark. What should I pay attention to? For this plan, it helps to revise the resume project description, also highlight achievements and keywords, and remember to adjust the target job position."
+  },
+  {
+    "corpus_id": "583",
+    "content": "I have burning urination and lower abdominal pain. What is likely? This situation should focus on burning urination and lower abdominal pain, and it is reasonable to consider urinary tract infection and get urine testing and medical advice."
+  },
+  {
+    "corpus_id": "584",
+    "content": "I have burning urination and lower abdominal pain. What is likely? A practical approach is to plan a weekend camping route, then check campsite parking availability, and finally prepare the tent and lighting equipment."
+  },
+  {
+    "corpus_id": "585",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? From a medical perspective, back pain shooting down the leg is an important clue; you should watch for weakness or numbness, then seek evaluation if symptoms progress."
+  },
+  {
+    "corpus_id": "586",
+    "content": "After lifting a heavy box, I have back pain shooting down the leg. What matters? You could start by compare short-term fund performance, continue to review recent net value changes, and later control the monthly entertainment budget."
+  },
+  {
+    "corpus_id": "587",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? The key medical points are to recognize painful eye with blurry vision, to possible eye emergency, and to see ophthalmology urgently."
+  },
+  {
+    "corpus_id": "588",
+    "content": "One eye suddenly became painful and vision is blurry. What should I do? For this plan, it helps to organize a movie watchlist, also choose comedy or mystery films, and remember to buy tickets for a suitable showtime."
+  },
+  {
+    "corpus_id": "589",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? This situation should focus on newborn feeding poorly, and it is reasonable to unusually sleepy and seek urgent pediatric assessment."
+  },
+  {
+    "corpus_id": "590",
+    "content": "A newborn is feeding poorly and seems unusually sleepy. Is this serious? A practical approach is to clean the kitchen storage shelves, then sort seasoning bottles by category, and finally replace old food containers."
+  },
+  {
+    "corpus_id": "591",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? From a medical perspective, fever with stiff neck is an important clue; you should severe headache, then urgent evaluation for meningitis risk."
+  },
+  {
+    "corpus_id": "592",
+    "content": "Fever with stiff neck and severe headache appeared suddenly. What is the concern? You could start by choose a phone case color, continue to compare screen protector prices, and later order accessories during a discount."
+  },
+  {
+    "corpus_id": "593",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? The key medical points are to recognize swollen painful warm calf, to consider deep vein thrombosis, and to seek prompt medical evaluation."
+  },
+  {
+    "corpus_id": "594",
+    "content": "My calf is swollen, painful, and warm after a long flight. What should I consider? For this plan, it helps to book a train ticket for the holiday, also check hotel cancellation rules, and remember to pack chargers and travel documents."
+  },
+  {
+    "corpus_id": "595",
+    "content": "I burned my hand and blisters appeared. How should I handle it? This situation should focus on hand burn with blisters, and it is reasonable to cool the burn and protect the skin and seek care if large or severe."
+  },
+  {
+    "corpus_id": "596",
+    "content": "I burned my hand and blisters appeared. How should I handle it? A practical approach is to practice a guitar chord progression, then record a short melody, and finally adjust the rhythm with a metronome."
+  },
+  {
+    "corpus_id": "597",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? From a medical perspective, vomiting and diarrhea after leftovers is an important clue; you should monitor hydration and fever, then seek care if severe or persistent."
+  },
+  {
+    "corpus_id": "598",
+    "content": "After eating leftovers, I have vomiting and diarrhea. What should I monitor? You could start by write a monthly reading plan, continue to select two history books, and later summarize notes after each chapter."
+  },
+  {
+    "corpus_id": "599",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? The key medical points are to recognize rapid heartbeat and chest discomfort, to rule out cardiac symptoms when uncertain, and to seek medical advice if severe or new."
+  },
+  {
+    "corpus_id": "600",
+    "content": "I feel rapid heartbeat and chest discomfort during stress. How should I judge it? For this plan, it helps to water the balcony plants, also trim yellow leaves, and remember to move the pots to better sunlight."
+  }
+]

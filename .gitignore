@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+results/
+result.json
+
+# Temporary checkpoints are not part of the released model package.
+*.pt
+*.pth
+*.ckpt
+
+# Base language-model weights are obtained from their original provider.
+/base_model/
+
+# Archives and OS files
+*.zip
+*.tar
+*.tar.gz
+.DS_Store

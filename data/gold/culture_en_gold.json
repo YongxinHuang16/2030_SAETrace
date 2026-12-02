@@ -1,0 +1,2342 @@
+[
+  {
+    "corpus_id": "1",
+    "content": "Visitors to Kenya and Tanzania may need to understand Kenyan coastal kanga use as indirect appearance-based communication. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. On the Kenyan coast, a woman’s kanga is not only clothing but also a socially recognized way to communicate sensitive messages indirectly and appropriately through printed sayings and presentation.",
+    "gold_spans": [
+      {
+        "text": "Kenyan coastal kanga use as indirect appearance-based communication",
+        "start": 54,
+        "end": 121,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "2",
+    "content": "In Nigeria, people often pay attention to Yorùbá ceremonial cloth signal who the honorees are at major events. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. At major Yorùbá ceremonies in southwestern Nigeria, special cloth such as aṣọ òkè is associated with formal, elevated dress, and celebrants may be visually distinguished from guests through their mode of dressing.",
+    "gold_spans": [
+      {
+        "text": "Yorùbá ceremonial cloth signal who the honorees are at major events",
+        "start": 42,
+        "end": 109,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "3",
+    "content": "Community life in Nigeria can include Yoruba ceremonial dress mark who the celebrants are. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Yoruba ceremonial settings, clothing is not just decorative: specific formal items and coordinated dress can signal role and occasion. Aso oke is worn at major events such as engagements, weddings, naming ceremonies, house warmings, and funerals, and celebr.",
+    "gold_spans": [
+      {
+        "text": "Yoruba ceremonial dress mark who the celebrants are",
+        "start": 38,
+        "end": 89,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "4",
+    "content": "In Tanzania, Tanzanian classrooms avoid public error exposure and rely on teacher-led correction is part of local education culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Tanzanian school settings described in the sources, students may be less likely to speak up spontaneously, may avoid embarrassment around public mistakes, and may accept age-graded teacher authority. Error-focused teaching works better when teachers correct.",
+    "gold_spans": [
+      {
+        "text": "Tanzanian classrooms avoid public error exposure and rely on teacher-led correction",
+        "start": 13,
+        "end": 96,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "5",
+    "content": "Visitors to South Africa may need to understand South African classrooms need to bridge home-based status rules and school definitions of achievement. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In South Africa, some children arrive at school having learned home-based status rules such as deference to elders, following order of seniority, and learning by carrying out tasks from adults. A useful educational norm is to recognize that these prior experie.",
+    "gold_spans": [
+      {
+        "text": "South African classrooms need to bridge home-based status rules and school definitions of achievement",
+        "start": 48,
+        "end": 149,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "6",
+    "content": "In Namibia and United Kingdom, people often pay attention to Namibian primary science classes avoid open discussion of taboo topics. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In a documented Namibian bilingual primary school case, cultural taboos around topics such as sexual reproduction and excretion reduced students’ willingness to speak and made it harder for the teacher to explain sensitive science content openly.",
+    "gold_spans": [
+      {
+        "text": "Namibian primary science classes avoid open discussion of taboo topics",
+        "start": 61,
+        "end": 131,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "7",
+    "content": "Community life in Tanzania can include Tanzania: closer conversational distance be normal, especially in everyday interactions. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Tanzania, conversational distance is often closer than in many Western settings, and light touch such as a tap on the shoulder or arm can be normal in everyday interaction.",
+    "gold_spans": [
+      {
+        "text": "Tanzania: closer conversational distance be normal, especially in everyday interactions",
+        "start": 39,
+        "end": 126,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "8",
+    "content": "In Ghana and Nigeria, Left-hand use be disrespectful in some West African interactions is part of local etiquette social norms. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In several West African communities, using the left hand for interpersonal actions such as shaking hands, passing something, or pointing at a person can be treated as disrespectful or insulting. If the left hand must be used, people may soften this by apologiz.",
+    "gold_spans": [
+      {
+        "text": "Left-hand use be disrespectful in some West African interactions",
+        "start": 22,
+        "end": 86,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "9",
+    "content": "Visitors to The Gambia and South Africa may need to understand the right hand for handshakes and passing items in many African settings. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In several African contexts described in the sources, the left hand is treated as inappropriate for social exchange. A safer norm is to use the right hand for handshakes, eating, and passing or receiving items; using the left hand can be taken as disrespectful.",
+    "gold_spans": [
+      {
+        "text": "the right hand for handshakes and passing items in many African settings",
+        "start": 63,
+        "end": 135,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "10",
+    "content": "In South Africa, people often pay attention to South African widow mourning rules restrict movement and visible social participation. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In some South African communities, widowhood mourning is governed by specific public-behavior rules: widows may be expected to wear black or dark mourning clothes for six to twelve months, avoid visiting neighbors or attending functions, and limit their public.",
+    "gold_spans": [
+      {
+        "text": "South African widow mourning rules restrict movement and visible social participation",
+        "start": 47,
+        "end": 132,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "11",
+    "content": "Community life in Southern Africa can include Southern Africa initiation rites as family-recognized transitions into adulthood. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In some Southern African communities, initiation rites for adolescents are not treated as private milestones only; they are structured transitions involving separation from home, instruction in ethics and social responsibilities, and reintegration into family.",
+    "gold_spans": [
+      {
+        "text": "Southern Africa initiation rites as family-recognized transitions into adulthood",
+        "start": 46,
+        "end": 126,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "12",
+    "content": "In Nigeria and Uganda, Nigeria postpartum support and naming as family life-cycle rites is part of local family social structure. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In some Nigerian communities, the period around birth is treated as a family life-cycle ceremony, not just a medical event: postpartum care such as omugwo involves female relatives supporting the new mother, and naming ceremonies publicly incorporate the child.",
+    "gold_spans": [
+      {
+        "text": "Nigeria postpartum support and naming as family life-cycle rites",
+        "start": 23,
+        "end": 87,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "13",
+    "content": "Visitors to Ghana may need to understand Ashanti Odwira festival gift and tribute exchange in Ghana. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In the Ashanti Odwira festival in Kumasi, communities bring tributes and gifts to the Asantehene, who then redistributes goods publicly; the exchange is tied to ancestor rites, first-yam observances, and the ruler’s responsibility to use wealth for the wider p.",
+    "gold_spans": [
+      {
+        "text": "Ashanti Odwira festival gift and tribute exchange in Ghana",
+        "start": 41,
+        "end": 99,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "14",
+    "content": "In Africa, people often pay attention to Zambia Kuomboka timing is set close to the event and disrupt fixed work schedules. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Zambia's Lozi Kuomboka ceremony, the date is not fixed far in advance. The Litunga sets it only a few weeks beforehand based on floodwater level, food availability, and the moon, and the Maoma drums function as a summons for participants. For work planning.",
+    "gold_spans": [
+      {
+        "text": "Zambia Kuomboka timing is set close to the event and disrupt fixed work schedules",
+        "start": 41,
+        "end": 122,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "15",
+    "content": "Community life in Africa can include Accra Homowo season noise ban change when and how business gatherings are scheduled. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In parts of Accra, the Ga Traditional Council’s pre-Homowo ban on drumming and loud public noise is a live cultural constraint, so people may shift gatherings toward quieter daytime meals, hotel lounges, or business-oriented venues instead of amplified evening.",
+    "gold_spans": [
+      {
+        "text": "Accra Homowo season noise ban change when and how business gatherings are scheduled",
+        "start": 37,
+        "end": 120,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "16",
+    "content": "In Ghana, Serving a customary staple to welcome guests among the Dagaaba of Ghana is part of local food culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. A specific example from Africa: among the Dagaaba of north-west Ghana, hosts are expected to prepare tuozaafi, the main staple, to welcome visitors, even if the household has already prepared a different meal for themselves.",
+    "gold_spans": [
+      {
+        "text": "Serving a customary staple to welcome guests among the Dagaaba of Ghana",
+        "start": 10,
+        "end": 81,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "17",
+    "content": "Visitors to Ethiopia may need to understand Ethiopia fasting schedules affect when food is served and which foods are offered. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Ethiopia, fasting schedules differ by religious tradition and can directly shape meal timing and feast patterns. For Ethiopian Orthodox Tewahedo Church followers, many fasting days involve abstaining from food and drink until at least noon and avoiding meat.",
+    "gold_spans": [
+      {
+        "text": "Ethiopia fasting schedules affect when food is served and which foods are offered",
+        "start": 44,
+        "end": 125,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "18",
+    "content": "In United Kingdom, people often pay attention to Benin Ague fasting before the New Yam celebration. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In the Edo Ague-Osa period described for Benin, participants abstained from eating newly harvested yams before the New Yam festival, and the fasting period also carried broader restrictions such as suspension of marriages, burials, drumming, and for core parti.",
+    "gold_spans": [
+      {
+        "text": "Benin Ague fasting before the New Yam celebration",
+        "start": 49,
+        "end": 98,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "19",
+    "content": "Community life in Sub-Saharan Africa can include North West Cameroon health research consent requires community entry before individual consent. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In North West Cameroon research and health-consent approaches may be expected to start with recognized community entry points such as the health centre and the Fon (traditional leader), with time spent sensitizing the community, before asking individuals for c.",
+    "gold_spans": [
+      {
+        "text": "North West Cameroon health research consent requires community entry before individual consent",
+        "start": 49,
+        "end": 143,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "20",
+    "content": "In Uganda, Rural Uganda mental health care involves parallel referral patterns between traditional, faith, and biomedical providers is part of local health medical culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In rural eastern Uganda, mental health care may involve multiple healing systems at once. Traditional healers and faith healers routinely refer patients to biomedical providers, but reciprocal referrals from biomedical providers are rare, and collaboration is.",
+    "gold_spans": [
+      {
+        "text": "Rural Uganda mental health care involves parallel referral patterns between traditional, faith, and biomedical providers",
+        "start": 11,
+        "end": 131,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "21",
+    "content": "Visitors to Africa may need to understand In some African vaccination settings, preventive care decisions are shaped by community networks and practical knowledge gaps. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. For routine childhood vaccination in several African study settings, preventive care decisions are not treated as purely individual choices: caregivers’ uptake is influenced by social communities and networks, as well as by lack of information or knowledge abo.",
+    "gold_spans": [
+      {
+        "text": "In some African vaccination settings, preventive care decisions are shaped by community networks and practical knowledge gaps",
+        "start": 42,
+        "end": 167,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "22",
+    "content": "In South Africa, people often pay attention to South Africa AV liability debates center on whether the legal category of 'driver' must stay human. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In South Africa, current road-traffic law defines a driver as a person, so autonomous-vehicle liability discussions are framed around whether the law should keep responsibility with a human operator or shift it toward manufacturers through legislative amendmen.",
+    "gold_spans": [
+      {
+        "text": "South Africa AV liability debates center on whether the legal category of 'driver' must stay human",
+        "start": 47,
+        "end": 145,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "23",
+    "content": "Community life in Ghana can include Accra’s Ga ban on drumming creates a temporary public noise restriction. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Accra, the Ga community’s annual pre-Hɔmɔwɔ ban on drumming functions as a citywide ritual noise restriction. The source says the restriction has been extended to commercial and religious institutions, and that the state enforced a 1995 noise-abatement byla.",
+    "gold_spans": [
+      {
+        "text": "Accra’s Ga ban on drumming creates a temporary public noise restriction",
+        "start": 36,
+        "end": 107,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "24",
+    "content": "In Ghana, Accra’s Hɔmɔwɔ season bring citywide restrictions on recording and amplified sound is part of local law public norms. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Accra, the Ga community’s Hɔmɔwɔ preparations include an official ritual noise restriction known as the ban on drumming, which has historically been extended across the city and enforced through noise-abatement mechanisms. In related sacred settings, people.",
+    "gold_spans": [
+      {
+        "text": "Accra’s Hɔmɔwɔ season bring citywide restrictions on recording and amplified sound",
+        "start": 10,
+        "end": 92,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "25",
+    "content": "Visitors to Madagascar may need to understand Madagascar village-visit and sacred-site etiquette around local fady. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Madagascar, pilgrimage or sacred-site visits may be governed by local fady (ancestral taboos) that vary by village, clan, sacred site, and even day. A visitor should ask about fady before entering a community or sacred place, follow a local guide’s instruct.",
+    "gold_spans": [
+      {
+        "text": "Madagascar village-visit and sacred-site etiquette around local fady",
+        "start": 46,
+        "end": 114,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "26",
+    "content": "In Ghana and Nigeria, people often pay attention to Ghana Fante interfaith marriage treats families as kin alliances, not just a couple’s private choice. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. Among Fante communities in Ghana, Christian-Muslim interaction can be structured through marriage-based kinship: marriage is treated as an alliance between families, and religious difference is often negotiated through family involvement and formal conditions.",
+    "gold_spans": [
+      {
+        "text": "Ghana Fante interfaith marriage treats families as kin alliances, not just a couple’s private choice",
+        "start": 52,
+        "end": 152,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "27",
+    "content": "Community life in Ghana can include Ghana Fante interfaith marriages are treated as alliances between Christian and Muslim families, not just two individuals. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Fante communities in Ghana's Central Region, Christian-Muslim interaction in marriage is framed through affinal kinship: a marriage is understood as an alliance between families, and even when the spouses are from different religions, the relationship exten.",
+    "gold_spans": [
+      {
+        "text": "Ghana Fante interfaith marriages are treated as alliances between Christian and Muslim families, not just two individuals",
+        "start": 36,
+        "end": 157,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "28",
+    "content": "In Kenya and Malawi, East African workplace decisions allow group input but reserve the final call for the highest-ranking person is part of local work business. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In East African business settings, meetings may invite everyone to speak, but collective discussion does not necessarily mean egalitarian decision-making; the highest-ranking person is often expected to make the final decision.",
+    "gold_spans": [
+      {
+        "text": "East African workplace decisions allow group input but reserve the final call for the highest-ranking person",
+        "start": 21,
+        "end": 129,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "29",
+    "content": "Visitors to Uganda may need to understand Ugandan workplace gift or appreciation should protect hierarchy and personal rapport. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Ugandan work settings, appreciation or gift-like gestures land better when they are embedded in personal relationship-building and handled with respect for hierarchy, age, and indirect communication rather than as blunt, purely transactional exchanges.",
+    "gold_spans": [
+      {
+        "text": "Ugandan workplace gift or appreciation should protect hierarchy and personal rapport",
+        "start": 42,
+        "end": 126,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "30",
+    "content": "In Ghana, people often pay attention to Ghana business gifts should be respectful, modest, and timed carefully around religious observance. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Ghanaian business settings, gift exchange is better framed as a respectful, relationship-building gesture than as a flashy reward. Modest but thoughtful gifts fit better, and timing matters around prayer times or religious observances.",
+    "gold_spans": [
+      {
+        "text": "Ghana business gifts should be respectful, modest, and timed carefully around religious observance",
+        "start": 40,
+        "end": 138,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "31",
+    "content": "Community life in Vietnam, Cambodia, and Laos can include Dress modestly and remove shoes in religious or home settings in Indochina. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Vietnam, Cambodia, and Laos, appearance norms become stricter around temples, other places of worship, and private homes: covering knees and shoulders is expected, and footwear and headgear should be removed before entering those spaces.",
+    "gold_spans": [
+      {
+        "text": "Dress modestly and remove shoes in religious or home settings in Indochina",
+        "start": 58,
+        "end": 132,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "32",
+    "content": "In Indonesia, Balinese temple ceremonies require modest, correctly worn traditional dress is part of local dress appearance. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Balinese Hindu temple ceremonies, ceremonial clothing is governed by specific etiquette: women are expected to wear covered, modest, neat traditional dress such as kebaya with fabric/kamben and selendang, and overly revealing clothing is considered inapprop.",
+    "gold_spans": [
+      {
+        "text": "Balinese temple ceremonies require modest, correctly worn traditional dress",
+        "start": 14,
+        "end": 89,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "33",
+    "content": "Visitors to Vietnam may need to understand Vietnamese áo dài as formal ceremonial wear. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Vietnam, the áo dài is specifically associated with formal ceremonial settings rather than ordinary daily dress; men wear it less often and generally for ceremonies such as weddings or funerals.",
+    "gold_spans": [
+      {
+        "text": "Vietnamese áo dài as formal ceremonial wear",
+        "start": 43,
+        "end": 86,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "34",
+    "content": "In China, people often pay attention to Taiwan teacher feedback after failure emphasizes duty and continued effort. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Taiwan school-related contexts studied as Confucian heritage culture, teacher responses to academic failure may emphasize whether the student fulfilled their duty through effort, not only whether they have innate ability. Feedback can take forms such as com.",
+    "gold_spans": [
+      {
+        "text": "Taiwan teacher feedback after failure emphasizes duty and continued effort",
+        "start": 40,
+        "end": 114,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "35",
+    "content": "Community life in Singapore and Thailand can include East Asian higher education ties credential status to high-stakes entry exams and family expectations. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Confucian-influenced higher education contexts in East Asia, the status of educational credentials is often linked to high-stakes entrance examinations and the hierarchy of institutions. Families may treat exam performance and admission outcomes as markers.",
+    "gold_spans": [
+      {
+        "text": "East Asian higher education ties credential status to high-stakes entry exams and family expectations",
+        "start": 53,
+        "end": 154,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "36",
+    "content": "In China, Taiwan school feedback frame persistence as a duty after failure is part of local education culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Taiwan and related Confucian-heritage school settings, academic setbacks may be addressed through duty-based feedback: teachers can frame persistence and continued effort as part of a student’s role obligation, rather than treating failure mainly as evidenc.",
+    "gold_spans": [
+      {
+        "text": "Taiwan school feedback frame persistence as a duty after failure",
+        "start": 10,
+        "end": 74,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "37",
+    "content": "Visitors to Japan may need to understand Japan: crowded settings involve deliberate psychological distancing. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Japan, people may prefer relatively wider interpersonal distance with strangers, yet in crowded public settings they often manage unavoidable closeness by avoiding eye contact, staying quiet, and using phones or earphones rather than treating proximity as a.",
+    "gold_spans": [
+      {
+        "text": "Japan: crowded settings involve deliberate psychological distancing",
+        "start": 41,
+        "end": 108,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "38",
+    "content": "In Japan and United Kingdom, people often pay attention to Japan: avoid assuming hugs or casual touch are standard with new acquaintances. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Japan, acceptable touch is strongly relationship-dependent, and hugs are usually less common than in many Western settings. With strangers or new acquaintances, a bow or offered handshake is a safer greeting than initiating a hug or other casual touch.",
+    "gold_spans": [
+      {
+        "text": "Japan: avoid assuming hugs or casual touch are standard with new acquaintances",
+        "start": 59,
+        "end": 137,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "39",
+    "content": "Community life in Indonesia, Malaysia, and Brunei can include initiating opposite-sex touch in some Muslim Southeast Asian settings. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In some Muslim-majority Asian settings, touch boundaries can include not initiating physical contact with someone of the opposite sex. A handshake may be acceptable only if the other person offers first, and in some cases a smile or nod is the safer greeting.",
+    "gold_spans": [
+      {
+        "text": "initiating opposite-sex touch in some Muslim Southeast Asian settings",
+        "start": 62,
+        "end": 131,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "40",
+    "content": "In Vietnam, Vietnam family funerals emphasize joint responsibility and traditional rites is part of local family social structure. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Vietnam, planning a parent’s or close relative’s funeral is often treated as a major family responsibility, with traditional rites commonly followed and many family and community members involved rather than leaving decisions to one individual alone.",
+    "gold_spans": [
+      {
+        "text": "Vietnam family funerals emphasize joint responsibility and traditional rites",
+        "start": 12,
+        "end": 88,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "41",
+    "content": "Visitors to China may need to understand Traditional Chinese coming-of-age rites stress visible respect and adult responsibility. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In traditional Chinese Confucian coming-of-age rites, the ceremony is not only celebratory; it is structured to signal a change in status and expected conduct. The capping ritual for boys, and the corresponding hair-pinning rite for girls, marked entry into ad.",
+    "gold_spans": [
+      {
+        "text": "Traditional Chinese coming-of-age rites stress visible respect and adult responsibility",
+        "start": 41,
+        "end": 128,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "42",
+    "content": "In South Korea, people often pay attention to South Korean wedding rituals combine a modern ceremony with groom-family bows. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In South Korea, a wedding may include a commercial hall ceremony followed by a ritual in which the couple changes into traditional clothing, bows to members of the groom’s family, offers them cups of wine, and receives dates and chestnuts as a fertility wish.",
+    "gold_spans": [
+      {
+        "text": "South Korean wedding rituals combine a modern ceremony with groom-family bows",
+        "start": 46,
+        "end": 123,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "43",
+    "content": "Community life in China can include China: matching cash gift amounts at festival and family celebrations. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In China, cash gifts are a customary part of major social events and festival visits, and the amount is expected to match the relationship and local norms rather than be purely individual choice.",
+    "gold_spans": [
+      {
+        "text": "China: matching cash gift amounts at festival and family celebrations",
+        "start": 36,
+        "end": 105,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "44",
+    "content": "In Indonesia, Indonesia Lebaran planning should account for mudik shutdowns and pre-holiday THR payments is part of local festivals celebrations. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Indonesia, Lebaran commonly brings mass homeward travel (mudik), extended workplace closures or collective leave, and a legally required THR holiday payment before the holiday. Around this period, it is prudent to avoid scheduling critical deadlines, assume.",
+    "gold_spans": [
+      {
+        "text": "Indonesia Lebaran planning should account for mudik shutdowns and pre-holiday THR payments",
+        "start": 14,
+        "end": 104,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "45",
+    "content": "Visitors to Indonesia may need to understand Indonesia Lebaran planning should account for mass homecoming and extended closure patterns. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Indonesia, Lebaran commonly reshapes work schedules beyond the official holiday dates: many employees travel home for mudik, government-declared collective leave can extend the break, and some workplaces adjust Ramadan hours before the holiday. Managers sho.",
+    "gold_spans": [
+      {
+        "text": "Indonesia Lebaran planning should account for mass homecoming and extended closure patterns",
+        "start": 45,
+        "end": 136,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "46",
+    "content": "In Japan, people often pay attention to Japanese engagement food gifts carry symbolic meaning. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Japan, engagement ceremonies (yuino) may include multiple symbolic food gifts. Food items can make up about half of the gift set, so treating them as mere consumables or casual presents can miss their ritual meaning.",
+    "gold_spans": [
+      {
+        "text": "Japanese engagement food gifts carry symbolic meaning",
+        "start": 40,
+        "end": 93,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "47",
+    "content": "Community life in India can include Scheduling around Navratri fasting in India. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In India, Navratri is a widely observed nine-day Hindu fast, but fasting patterns are not uniform; they vary by region, local culture, and religious belief, and some people may eat only once or twice a day or avoid specific foods during the period.",
+    "gold_spans": [
+      {
+        "text": "Scheduling around Navratri fasting in India",
+        "start": 36,
+        "end": 79,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "48",
+    "content": "In Malaysia, Indonesia, and Singapore, Hari Raya open-house feasting after fasting in parts of Muslim Southeast Asia is part of local food culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Malay, Indonesian, Singaporean, and broader Muslim Southeast Asian contexts, Hari Raya / Eid feasting is tied to the end of fasting and may include an 'open house' practice where homes receive many visitors and food is shared beyond the immediate family.",
+    "gold_spans": [
+      {
+        "text": "Hari Raya open-house feasting after fasting in parts of Muslim Southeast Asia",
+        "start": 39,
+        "end": 116,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "49",
+    "content": "Visitors to Thailand may need to understand Thailand palliative care discussions be introduced gently and negotiated with family involvement. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In a Thai palliative care context, informed discussions about future or end-of-life treatment may be handled as a relational process rather than a purely individual, one-time consent exchange: clinicians often use gentle, paced disclosure, decisions are negoti.",
+    "gold_spans": [
+      {
+        "text": "Thailand palliative care discussions be introduced gently and negotiated with family involvement",
+        "start": 44,
+        "end": 140,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "50",
+    "content": "In China, people often pay attention to Taiwan end-of-life prevention and care discussions be routed through family elders. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Taiwanese end-of-life care settings, families may avoid direct discussion of serious decline and may expect the oldest family member to play a key role in receiving or relaying bad news. Some families also prefer taking a dying patient home because of a bel.",
+    "gold_spans": [
+      {
+        "text": "Taiwan end-of-life prevention and care discussions be routed through family elders",
+        "start": 40,
+        "end": 122,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "51",
+    "content": "Community life in China can include Hong Kong Chinese women delay HPV vaccination when preventive care is not routinely discussed and the vaccine is stigmatized. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In a Hong Kong Chinese preventive-care context, HPV vaccination decisions may be delayed when preventive care is not routinely raised in consultations, information from primary care doctors is limited, and the vaccine is stigmatized or moralized because it is.",
+    "gold_spans": [
+      {
+        "text": "Hong Kong Chinese women delay HPV vaccination when preventive care is not routinely discussed and the vaccine is stigmatized",
+        "start": 36,
+        "end": 160,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "52",
+    "content": "In Singapore, Singapore AV liability planning shifts accountability from drivers to corporate operators is part of local law public norms. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Singapore’s emerging autonomous-vehicle framework, accountability is being explicitly reorganized around named operational roles and a shift from individual to corporate responsibility for SAE Level 4 and above vehicles. The framework distinguishes actors s.",
+    "gold_spans": [
+      {
+        "text": "Singapore AV liability planning shifts accountability from drivers to corporate operators",
+        "start": 14,
+        "end": 103,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "53",
+    "content": "Visitors to Japan may need to understand Japan public photography: follow posted no-photo rules and avoid close-up shots of identifiable strangers. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Japan, public photography norms are narrow but concrete: follow posted \"No Photography\" or \"No Flash\" signs in places such as temples, shrines, museums, performances, shops, and some station areas, and avoid close-up photos of identifiable strangers without.",
+    "gold_spans": [
+      {
+        "text": "Japan public photography: follow posted no-photo rules and avoid close-up shots of identifiable strangers",
+        "start": 41,
+        "end": 146,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "54",
+    "content": "In Japan, people often pay attention to Japan public photography: ask before photographing identifiable strangers. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Japan, photographing identifiable strangers in public is treated as a privacy-sensitive act rather than a casual public-space freedom. A concrete norm is to ask first before taking a close-up of a person, and in Kyoto's Gion area there are active signs and.",
+    "gold_spans": [
+      {
+        "text": "Japan public photography: ask before photographing identifiable strangers",
+        "start": 40,
+        "end": 113,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "55",
+    "content": "Community life in Japan can include Japan Shinto shrine visits: follow the approach and prayer etiquette. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. At Shinto shrines in Japan, a visit is not treated as casual sightseeing only: visitors are expected to acknowledge the shrine as sacred space by bowing lightly at the torii, avoiding the center of the approach when possible, cleansing hands and mouth at the p.",
+    "gold_spans": [
+      {
+        "text": "Japan Shinto shrine visits: follow the approach and prayer etiquette",
+        "start": 36,
+        "end": 104,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "56",
+    "content": "In Asia, North Lombok interfaith rituals emphasize non-interference and cooperation is part of local religion belief. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In the interfaith setting described for Pemenang Timur Village in North Lombok, religious moderation is practiced through explicit norms of acknowledging others' beliefs without interference, respecting different rituals without imposing one's own beliefs, and.",
+    "gold_spans": [
+      {
+        "text": "North Lombok interfaith rituals emphasize non-interference and cooperation",
+        "start": 9,
+        "end": 83,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "57",
+    "content": "Visitors to Singapore may need to understand Singapore interfaith settings normalize participation across traditions without requiring exclusive religious boundaries. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Singapore’s religiously diverse setting, interfaith interaction can include limited participation across traditions rather than strict separation. Survey evidence shows many Singaporeans see multiple major religions as compatible with national culture, and.",
+    "gold_spans": [
+      {
+        "text": "Singapore interfaith settings normalize participation across traditions without requiring exclusive religious boundaries",
+        "start": 45,
+        "end": 165,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "58",
+    "content": "In Japan, people often pay attention to Japan workplace decisions build consensus step by step despite hierarchy. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Japanese business settings, formal hierarchy can coexist with a bottom-up decision process in which agreement is built in steps before a final decision is made.",
+    "gold_spans": [
+      {
+        "text": "Japan workplace decisions build consensus step by step despite hierarchy",
+        "start": 40,
+        "end": 112,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "59",
+    "content": "Community life in China can include China business gifting: relationship-building is expected, but gifts that seek improper advantage cross into bribery. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In China business settings, gift exchange can be a normal way to show respect and maintain relationships and reciprocity, but it is bounded by legitimacy: gifts tied to seeking improper transaction opportunities or advantages can be treated as commercial bribe.",
+    "gold_spans": [
+      {
+        "text": "China business gifting: relationship-building is expected, but gifts that seek improper advantage cross into bribery",
+        "start": 36,
+        "end": 152,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "60",
+    "content": "In China, China business gift-giving: reciprocity matters, but gifts must stay within legitimate relationship-building and compliance limits is part of local work business. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Chinese business settings, gift-giving can function as relationship maintenance and reciprocity within guanxi, but it is not automatically equivalent to bribery. A culturally appropriate approach is to treat gifts as symbolic, proportionate exchanges that s.",
+    "gold_spans": [
+      {
+        "text": "China business gift-giving: reciprocity matters, but gifts must stay within legitimate relationship-building and compliance limits",
+        "start": 10,
+        "end": 140,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "61",
+    "content": "Visitors to Italy may need to understand Italy religious-site dress expectations for visitors. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Italy, especially when entering Catholic religious sites such as the Vatican, visitors are expected to dress modestly rather than treating sightseeing clothes as acceptable everywhere.",
+    "gold_spans": [
+      {
+        "text": "Italy religious-site dress expectations for visitors",
+        "start": 41,
+        "end": 93,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "62",
+    "content": "In Norway, people often pay attention to Norwegian Hardanger wedding dress marks marital transition. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In the Hardanger region of Norway, bridal ceremonial clothing historically included an elaborate crown for the bride, which was exchanged for a marital cap during the wedding ceremony; the clothing itself signaled a change in marital status, not just festive s.",
+    "gold_spans": [
+      {
+        "text": "Norwegian Hardanger wedding dress marks marital transition",
+        "start": 41,
+        "end": 99,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "63",
+    "content": "Community life in Norway can include Norwegian Hardanger wedding dress signals marital transition. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Norway’s Hardanger folk-dress tradition, ceremonial clothing at weddings can visibly mark a change in marital status: brides wear elaborate crowns and then exchange them for marital caps during the wedding ceremony.",
+    "gold_spans": [
+      {
+        "text": "Norwegian Hardanger wedding dress signals marital transition",
+        "start": 37,
+        "end": 97,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "64",
+    "content": "In Italy and United States, Italian classrooms treat mistakes more directly than U.S.-style mitigation is part of local education culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In the Italian classroom example described in the research, teachers were more likely to respond to student mistakes directly, sometimes openly showing disappointment, and students were more likely to take responsibility for the mistake rather than having it s.",
+    "gold_spans": [
+      {
+        "text": "Italian classrooms treat mistakes more directly than U.S.-style mitigation",
+        "start": 28,
+        "end": 102,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "65",
+    "content": "Visitors to Europe may need to understand European higher education recognition expects transparent, evidence-based credential assessment. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In European higher education recognition practice, foreign qualifications are expected to be assessed through transparent, coherent procedures based on documented learning, qualification information, and whether there is a substantial difference—not on the cou.",
+    "gold_spans": [
+      {
+        "text": "European higher education recognition expects transparent, evidence-based credential assessment",
+        "start": 42,
+        "end": 137,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "66",
+    "content": "In Europe, people often pay attention to European qualification status is communicated through framework levels and formal recognition channels. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In cross-border European education settings, the status of a credential is often established through formal framework alignment and recognition processes rather than by school name alone. People may expect qualifications to be described by national framework o.",
+    "gold_spans": [
+      {
+        "text": "European qualification status is communicated through framework levels and formal recognition channels",
+        "start": 41,
+        "end": 143,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "67",
+    "content": "Community life in Germany, United Kingdom, and Spain can include Adjust conversational distance across Northern and Southern Europe. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. Personal space expectations differ within Europe. Sources describe Northern Europe, including Scandinavia, Germany, and the UK, as generally preferring more distance and less casual touch, while Spain, Italy, and Portugal are described as standing closer and u.",
+    "gold_spans": [
+      {
+        "text": "Adjust conversational distance across Northern and Southern Europe",
+        "start": 65,
+        "end": 131,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "68",
+    "content": "In United Kingdom, Finland, and France, Touch boundaries with strangers and acquaintances vary across European settings is part of local etiquette social norms. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. Touch boundaries are relationship-dependent in European contexts: touch that is acceptable with family or close friends may be inappropriate with strangers. Evidence from a multi-country study including the UK, Finland, France, Italy, and Russia found that all.",
+    "gold_spans": [
+      {
+        "text": "Touch boundaries with strangers and acquaintances vary across European settings",
+        "start": 40,
+        "end": 119,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "69",
+    "content": "Visitors to Finland, France, and Italy may need to understand Adjust physical distance and greeting touch by relationship in European settings. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In European examples from Finland, France, Italy, Russia, and the United Kingdom, touch boundaries depend strongly on relationship closeness: strangers are generally limited to low-intimacy contact such as hands, while closer friends and family are allowed mor.",
+    "gold_spans": [
+      {
+        "text": "Adjust physical distance and greeting touch by relationship in European settings",
+        "start": 62,
+        "end": 142,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "70",
+    "content": "In Europe, people often pay attention to Polish village mourning includes house marking, community death notification, and a vigil beside the body. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Polish traditional culture, mourning is not only private grief inside the nuclear family. It includes visible household and community practices such as marking the house of mourning, notifying village residents about the death, and holding a vigil at the bo.",
+    "gold_spans": [
+      {
+        "text": "Polish village mourning includes house marking, community death notification, and a vigil beside the body",
+        "start": 41,
+        "end": 146,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "71",
+    "content": "Community life in Spain, Italy, and Greece can include Mediterranean family transitions link leaving home with marriage or stable work. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Mediterranean European family systems, a major life-course transition is often treated as incomplete until a young adult has stable work and often marriage or couple formation; leaving the parental home tends to happen later and is closely tied to these mil.",
+    "gold_spans": [
+      {
+        "text": "Mediterranean family transitions link leaving home with marriage or stable work",
+        "start": 55,
+        "end": 134,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "72",
+    "content": "In Spain, Italy, and Greece, Mediterranean Europe: marriage marks leaving the parental home is part of local family social structure. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Mediterranean European family systems described in the sources, a common life-cycle pattern is late departure from the parental home, often tied to having a stable job and frequently to marriage or starting life as a couple, rather than leaving early for in.",
+    "gold_spans": [
+      {
+        "text": "Mediterranean Europe: marriage marks leaving the parental home",
+        "start": 29,
+        "end": 91,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "73",
+    "content": "Visitors to Sweden may need to understand Swedish Midsommar invitations and bring-your-own contribution norms. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Swedish Midsommar celebrations, especially private gatherings, guests are expected to contribute rather than arrive empty-handed. A common norm is the `knytkalas` potluck format: offer to bring food and drinks, bring your own alcohol or non-alcoholic altern.",
+    "gold_spans": [
+      {
+        "text": "Swedish Midsommar invitations and bring-your-own contribution norms",
+        "start": 42,
+        "end": 109,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "74",
+    "content": "In Europe, people often pay attention to Latvia's Līgo holiday reshape workdays around the midsummer break. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Latvia, the midsummer holiday period around Līgo/Jāņi can affect work scheduling beyond the official public holidays. For 2026, June 23 and 24 are public holidays, and a state-funded schedule shifts the June 22 workday off and moves it to Saturday, June 27;.",
+    "gold_spans": [
+      {
+        "text": "Latvia's Līgo holiday reshape workdays around the midsummer break",
+        "start": 41,
+        "end": 106,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "75",
+    "content": "Community life in Sweden can include Sweden Midsummer invitations and all-day participation expectations. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. For Swedish Midsummer, a private invitation often implies a shared-contribution gathering rather than a hosted meal. Guests are expected to offer specific contributions in advance, bring their own alcohol, and stay beyond the initial lunch rather than leaving.",
+    "gold_spans": [
+      {
+        "text": "Sweden Midsummer invitations and all-day participation expectations",
+        "start": 37,
+        "end": 104,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "76",
+    "content": "In Turkey, Ottoman-Turkish food gifts signaled goodwill without ostentation is part of local food culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Ottoman society, giving food—especially fruit, pastries, and sweets—was a common way to express welcome, congratulations, condolences, gratitude, or neighborly goodwill. Because food gifts were often home-grown or home-made, they could communicate sincerity.",
+    "gold_spans": [
+      {
+        "text": "Ottoman-Turkish food gifts signaled goodwill without ostentation",
+        "start": 11,
+        "end": 75,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "77",
+    "content": "Visitors to Croatia, United Kingdom, and Ireland may need to understand Fasting and feasting shape meal timing around Christian holidays in parts of Europe. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In several European traditions tied to the Christian calendar, meal timing and menu expectations shift around fasting periods: for example, Croatia has a custom of eating modestly on Christmas Eve before a larger Christmas Day meal, while Shrove Tuesday in the.",
+    "gold_spans": [
+      {
+        "text": "Fasting and feasting shape meal timing around Christian holidays in parts of Europe",
+        "start": 72,
+        "end": 155,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "78",
+    "content": "In Greece, people often pay attention to Orthodox fasting periods in Greece shape what is appropriate to serve or schedule. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Greek Orthodox contexts, fasting is not just about personal diet but follows specific calendar periods with food restrictions. During major fasts, observant people may avoid meat, dairy, eggs, and on some days fish or olive oil; the week immediately after C.",
+    "gold_spans": [
+      {
+        "text": "Orthodox fasting periods in Greece shape what is appropriate to serve or schedule",
+        "start": 41,
+        "end": 122,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "79",
+    "content": "Community life in Norway can include Northern Norway Sami mental health consultations require flexible language choice and indirect discussion of sensitive topics. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Sami mental health care in Northern Norway, informed participation may depend on allowing patients to choose language by topic and relationship, because some norm-regulated or sensitive topics may be easier to discuss in Norwegian rather than Sami, and pati.",
+    "gold_spans": [
+      {
+        "text": "Northern Norway Sami mental health consultations require flexible language choice and indirect discussion of sensitive topics",
+        "start": 37,
+        "end": 162,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "80",
+    "content": "In Europe, European preventive-care choices differ between professional help and self-help for non-acute conditions is part of local health medical culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In a European preventive-care context, especially for non-acute conditions, help-seeking norms can differ: some settings show a stronger preference for consulting professional healthcare, while others are more accepting of self-help or informal help. One cited.",
+    "gold_spans": [
+      {
+        "text": "European preventive-care choices differ between professional help and self-help for non-acute conditions",
+        "start": 11,
+        "end": 115,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "81",
+    "content": "Visitors to Europe may need to understand Mental health help-seeking be constrained by shared stigma norms in European countries. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In cross-national European data, shared stigma beliefs around mental illness can shape preventive care behavior by making people less likely to seek formal mental health support, even when they personally may need help.",
+    "gold_spans": [
+      {
+        "text": "Mental health help-seeking be constrained by shared stigma norms in European countries",
+        "start": 42,
+        "end": 128,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "82",
+    "content": "In Europe, people often pay attention to Europe autonomous-vehicle liability debates focus on closing the 'responsibility gap'. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In European autonomous-vehicle regulation discussions, a specific public norm is that liability should not be left ambiguous when an automated driving system is in proper control. Policy documents highlight a 'responsibility gap' if the user-in-charge is not a.",
+    "gold_spans": [
+      {
+        "text": "Europe autonomous-vehicle liability debates focus on closing the 'responsibility gap'",
+        "start": 41,
+        "end": 126,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "83",
+    "content": "Community life in Italy can include Rome church photography pauses or stops during liturgical moments. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Rome’s major churches and basilicas, photography is not treated as automatically acceptable just because a site is public or touristic. Source material says many basilicas ban photography during liturgical celebrations, some sacred zones prohibit pictures e.",
+    "gold_spans": [
+      {
+        "text": "Rome church photography pauses or stops during liturgical moments",
+        "start": 36,
+        "end": 101,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "84",
+    "content": "In Spain, explicit no-photo rules inside major European religious sites is part of local law public norms. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. A concrete public-photography norm in Europe is that access rules at major religious sites can be much stricter than street norms: inside Barcelona’s Sagrada Família, photo, video, or sound-recording equipment is not allowed inside the Basilica unless a media.",
+    "gold_spans": [
+      {
+        "text": "explicit no-photo rules inside major European religious sites",
+        "start": 10,
+        "end": 71,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "85",
+    "content": "Visitors to Spain may need to understand Spanish pilgrimage cathedrals separate prayer access from tourist visits. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. At major European Catholic pilgrimage sites, especially in Spain, staff may actively separate worship from tourism: visits can be barred during Mass, visitors may be asked repeatedly to lower their voices, and some sites create separate access routes or queues.",
+    "gold_spans": [
+      {
+        "text": "Spanish pilgrimage cathedrals separate prayer access from tourist visits",
+        "start": 41,
+        "end": 113,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "86",
+    "content": "In United Kingdom, people often pay attention to UK interfaith services require explicit participation boundaries. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In some UK Christian interfaith settings, organizers are expected to define clearly what guests of other faiths may or may not do during worship, rather than assuming full ritual participation. Examples in Anglican guidance include telling non-Christian guests.",
+    "gold_spans": [
+      {
+        "text": "UK interfaith services require explicit participation boundaries",
+        "start": 49,
+        "end": 113,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "87",
+    "content": "Community life in Italy can include Brescia interfaith dialogue works better when minority communities are given visible speaking roles rather than being treated only as symbolic guests. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In the Italian city of Brescia, interfaith interaction is described as more effective when members of different religious communities can present their own perspectives and participate as recognised interlocutors in public dialogue, rather than being included.",
+    "gold_spans": [
+      {
+        "text": "Brescia interfaith dialogue works better when minority communities are given visible speaking roles rather than being treated only as symbolic guests",
+        "start": 36,
+        "end": 185,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "88",
+    "content": "In Sweden, Denmark, and Norway, Nordic workplace decisions seek broad consensus before commitment is part of local work business. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Nordic business settings such as Sweden, Denmark, and Norway, collective decisions are often shaped through broad consultation and joint problem-solving rather than a single senior leader deciding immediately.",
+    "gold_spans": [
+      {
+        "text": "Nordic workplace decisions seek broad consensus before commitment",
+        "start": 32,
+        "end": 97,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "89",
+    "content": "Visitors to Germany, Switzerland, and Sweden may need to understand German and Nordic business settings treat business gifts cautiously and not as a first-meeting opener. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In several European business settings, gift exchange is more restrained than in relationship-first contexts. Small or modest gifts may be acceptable, but lavish gifts can trigger compliance concerns, and giving a gift at the very start of a new business relati.",
+    "gold_spans": [
+      {
+        "text": "German and Nordic business settings treat business gifts cautiously and not as a first-meeting opener",
+        "start": 68,
+        "end": 169,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "90",
+    "content": "In Germany, people often pay attention to Germany business gifts are usually modest and sometimes avoided. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In German business settings, gift-giving between business associates is not common, and when gifts are given they are typically small, good quality, and not overly expensive. Some German companies also cap or prohibit accepted gifts, so checking company policy.",
+    "gold_spans": [
+      {
+        "text": "Germany business gifts are usually modest and sometimes avoided",
+        "start": 42,
+        "end": 105,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "91",
+    "content": "Community life in United States can include U.S. sectarian religious communities treat grooming and modest dress as visible signs of conformity. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In some U.S. sectarian religious communities such as Amish, Mennonite, Hutterite, and other conservative ethno-religious groups, grooming and appearance norms can function as explicit group boundary markers. Modest clothing, covered hair for women in some grou.",
+    "gold_spans": [
+      {
+        "text": "U.S. sectarian religious communities treat grooming and modest dress as visible signs of conformity",
+        "start": 44,
+        "end": 143,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "92",
+    "content": "In Canada, Potawatomi powwow Grand Entry attire is treated as mandatory, not costume is part of local dress appearance. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In the Citizen Potawatomi Nation's Family Reunion Festival powwow, entering the arena for Grand Entry requires specific attire, and the rules are framed as honoring a sacred space rather than as casual dress preference. The arena director states that women sho.",
+    "gold_spans": [
+      {
+        "text": "Potawatomi powwow Grand Entry attire is treated as mandatory, not costume",
+        "start": 11,
+        "end": 84,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "93",
+    "content": "Visitors to Canada may need to understand Indigenous regalia in Canada should not be treated as a costume. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Canadian Indigenous ceremonial settings, regalia is typically understood as traditional and often sacred clothing worn for events such as powwows, funerals, political gatherings, and celebrations of life. A practical norm is to avoid calling it a \"costume\".",
+    "gold_spans": [
+      {
+        "text": "Indigenous regalia in Canada should not be treated as a costume",
+        "start": 42,
+        "end": 105,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "94",
+    "content": "In United States, people often pay attention to U.S. classrooms frame mistakes through improvement opportunities rather than fixed ability. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In U.S. educational settings, a growth-oriented classroom culture is often communicated through concrete teacher practices such as allowing students to revise and resubmit work, emphasizing improvement over current performance, and explicitly stating that all.",
+    "gold_spans": [
+      {
+        "text": "U.S. classrooms frame mistakes through improvement opportunities rather than fixed ability",
+        "start": 48,
+        "end": 138,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "95",
+    "content": "Community life in United States can include U.S. postsecondary settings treat credential labels as unclear unless their level and type are specified. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In U.S. postsecondary education, credential status is not always assumed from the label alone; institutions and data systems distinguish among certificates, diplomas, degrees, and newer credentials, and there is active pressure to use common terminology so cre.",
+    "gold_spans": [
+      {
+        "text": "U.S. postsecondary settings treat credential labels as unclear unless their level and type are specified",
+        "start": 44,
+        "end": 148,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "96",
+    "content": "In United States, U.S. higher education treats self-advocacy as a marker of student legitimacy is part of local education culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In U.S. higher education, institutional norms often reward independent self-presentation and self-advocacy, while first-generation or working-class students may have been socialized to avoid burdening authority figures or to show respect through deference.",
+    "gold_spans": [
+      {
+        "text": "U.S. higher education treats self-advocacy as a marker of student legitimacy",
+        "start": 18,
+        "end": 94,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "97",
+    "content": "Visitors to United States and Canada may need to understand Arm's-length personal space is expected in U.S. and Canadian everyday interaction. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In many everyday conversations in the United States and Canada, standing about an arm's length away is considered appropriate, especially with acquaintances or people you do not know well. Touching during conversation is usually limited unless the relationship.",
+    "gold_spans": [
+      {
+        "text": "Arm's-length personal space is expected in U.S. and Canadian everyday interaction",
+        "start": 60,
+        "end": 141,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "98",
+    "content": "In United States, Canada, and United Kingdom, people often pay attention to Personal space and touch boundaries in U.S. and Canadian interactions. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In many U.S. and Canadian everyday interactions, people commonly keep about an arm’s-length distance and use limited touch with new acquaintances; closer contact or hugs are more typical for friends, while cheek-kissing is more common specifically in Quebec th.",
+    "gold_spans": [
+      {
+        "text": "Personal space and touch boundaries in U.S. and Canadian interactions",
+        "start": 76,
+        "end": 145,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "99",
+    "content": "Community life in United States and Canada can include Arm's-length space and limited casual touch in U.S. and Canadian acquaintanceships. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In common U.S. and Canadian etiquette guidance, acquaintances are generally expected to keep about arm’s-length personal space, use handshakes for first meetings, and avoid casual touch such as arm-touching or back-patting unless the relationship is closer.",
+    "gold_spans": [
+      {
+        "text": "Arm's-length space and limited casual touch in U.S. and Canadian acquaintanceships",
+        "start": 55,
+        "end": 137,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "100",
+    "content": "In North America, Oneida mourning as shared family labor in North America is part of local family social structure. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Oneida/Haudenosaunee mourning described in the source, grief is not treated only as a private feeling; mourning practices are carried collectively and can redistribute family care, logistics, and decision-making, especially through matrilineal responsibilit.",
+    "gold_spans": [
+      {
+        "text": "Oneida mourning as shared family labor in North America",
+        "start": 18,
+        "end": 73,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "101",
+    "content": "Visitors to North America may need to understand Indigenous end-of-life planning be discussed indirectly and guided by designated family coordinators. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In some Indigenous communities in Saskatchewan, end-of-life and burial matters may be handled through family- and community-specific protocol rather than generic funeral expectations. Because some protocols discourage speaking directly about death and dying, p.",
+    "gold_spans": [
+      {
+        "text": "Indigenous end-of-life planning be discussed indirectly and guided by designated family coordinators",
+        "start": 49,
+        "end": 149,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "102",
+    "content": "In North America, people often pay attention to Anishinaabe puberty rites reintroduce youth to family and community. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Anishinaabe life-cycle teachings in the Great Lakes region, puberty rites are not described as private milestones only for the individual. They can include fasting, gender-specific care during the ceremony, and then a formal reintroduction of the young pers.",
+    "gold_spans": [
+      {
+        "text": "Anishinaabe puberty rites reintroduce youth to family and community",
+        "start": 48,
+        "end": 115,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "103",
+    "content": "Community life in United States can include Potlatch gift distribution follows rank and signals acceptance in Northwest Coast Indigenous ceremonies. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In potlatch ceremonies among Indigenous communities of the Pacific Northwest Coast, gift exchange is not casual or equal-for-all. Hosts distribute gifts according to rank and established social protocol, and guests’ acceptance of the gifts publicly confirms th.",
+    "gold_spans": [
+      {
+        "text": "Potlatch gift distribution follows rank and signals acceptance in Northwest Coast Indigenous ceremonies",
+        "start": 44,
+        "end": 147,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "104",
+    "content": "In United States, U.S. holiday schedules depend on employer policy rather than automatic nationwide closure is part of local festivals celebrations. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In the United States, even federal holidays do not automatically mean all workplaces close. Private employers usually decide which holidays to observe, and some businesses also give time off on non-federal days such as the day after Thanksgiving or Christmas E.",
+    "gold_spans": [
+      {
+        "text": "U.S. holiday schedules depend on employer policy rather than automatic nationwide closure",
+        "start": 18,
+        "end": 107,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "105",
+    "content": "Visitors to United States may need to understand U.S. December holiday scheduling should not assume Christmas covers everyone. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In U.S. workplaces during the December holiday season, it is not considered sufficient to build the schedule only around Christmas. Employers are expected to accommodate other employees' religious observances as well, avoid assuming Christmas is universal, and.",
+    "gold_spans": [
+      {
+        "text": "U.S. December holiday scheduling should not assume Christmas covers everyone",
+        "start": 49,
+        "end": 125,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "106",
+    "content": "In United States, people often pay attention to Food gifts in central Alaskan Indigenous reciprocity. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In central Alaskan Indigenous Dene communities, food gifting is tied to reciprocity and relationship maintenance rather than being a simple one-way present. Potlatch-related food gifts create acknowledged obligations, and contemporary sharing of bush food betw.",
+    "gold_spans": [
+      {
+        "text": "Food gifts in central Alaskan Indigenous reciprocity",
+        "start": 48,
+        "end": 100,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "107",
+    "content": "Community life in United States can include Thanksgiving as a scheduled ritual meal in the United States. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In the United States, Thanksgiving dinner functions as a culturally significant scheduled feast. Sources describe it as a ritual meal tied to a prescribed holiday time, often centered on a large family gathering, and adaptable across different ethnic communiti.",
+    "gold_spans": [
+      {
+        "text": "Thanksgiving as a scheduled ritual meal in the United States",
+        "start": 44,
+        "end": 104,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "108",
+    "content": "In United States and Canada, Religious fasting schedules affect when food is offered or shared in North American settings is part of local food culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In North American food settings, it is important not to assume everyone follows the same eating schedule. Search results show that some religious communities observe specific fasting and feast timings, such as Muslims fasting during the day in Ramadan and brea.",
+    "gold_spans": [
+      {
+        "text": "Religious fasting schedules affect when food is offered or shared in North American settings",
+        "start": 29,
+        "end": 121,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "109",
+    "content": "Visitors to India, Mexico, and Canada may need to understand Navajo patient want traditional healer consultation included before consenting to major diagnostic procedures. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In some Navajo and other American Indian/Indigenous care settings, informed consent may not be experienced as a purely individual, immediate yes/no decision. A patient may want time to consult a traditional healer or family, and may disengage if a clinician tr.",
+    "gold_spans": [
+      {
+        "text": "Navajo patient want traditional healer consultation included before consenting to major diagnostic procedures",
+        "start": 61,
+        "end": 170,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "110",
+    "content": "In India, United States, and Canada, people often pay attention to Indigenous preventive care in North America require respectful discussion of traditional healing alongside screening and vaccination. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In preventive care with some Indigenous communities in North America, clinicians should not assume biomedicine is the only legitimate pathway. Source-supported guidance emphasizes cultural humility, listening first, and, where relevant to the patient, respectf.",
+    "gold_spans": [
+      {
+        "text": "Indigenous preventive care in North America require respectful discussion of traditional healing alongside screening and vaccination",
+        "start": 67,
+        "end": 199,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "111",
+    "content": "Community life in United States and India can include Indigenous patients in the U.S. expect preventive care discussions to respect traditional healing and shared decision-making. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In preventive care with American Indian and Alaska Native patients in the United States, a useful cultural anchor is not to assume a purely biomedical approach. Multiple sources indicate that some patients prefer holistic health frameworks, may use traditional.",
+    "gold_spans": [
+      {
+        "text": "Indigenous patients in the U.S. expect preventive care discussions to respect traditional healing and shared decision-making",
+        "start": 54,
+        "end": 178,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "112",
+    "content": "In United States, United States autonomous-vehicle liability is shaped by split authority between local road rules and broader vehicle regulation is part of local law public norms. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In the United States, autonomous-vehicle liability and compliance expectations are shaped by a public-law norm of split authority: local and state governments often control the rules of the road, while vehicle-system regulation is pushed toward national harmon.",
+    "gold_spans": [
+      {
+        "text": "United States autonomous-vehicle liability is shaped by split authority between local road rules and broader vehicle regulation",
+        "start": 18,
+        "end": 145,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "113",
+    "content": "Visitors to United States may need to understand United States public photography norms vary sharply by space and interference. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In the United States, photographing or filming in public is often legally protected, especially when recording government officials in public, but the norm is highly location- and conduct-sensitive: airports can be treated as nonpublic forums with tighter rule.",
+    "gold_spans": [
+      {
+        "text": "United States public photography norms vary sharply by space and interference",
+        "start": 49,
+        "end": 126,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "114",
+    "content": "In United States, people often pay attention to United States public photography: filming police is usually allowed, but not if you interfere or cross police boundaries. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In the United States, photographing or filming in public is generally allowed, including recording police officers performing duties in public. But this norm has a specific boundary: people are expected to keep a reasonable distance, obey police perimeters at.",
+    "gold_spans": [
+      {
+        "text": "United States public photography: filming police is usually allowed, but not if you interfere or cross police boundaries",
+        "start": 48,
+        "end": 168,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "115",
+    "content": "Community life in United States and Mexico can include Visiting Indigenous sacred sites in the U.S. requires checking local access rules and avoiding entry into ceremonies or burial grounds. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. A workable North American example is visits to Indigenous sacred sites and homelands in the United States: visitors should not assume a sacred place is open to the public, should check tribal or caretaker rules in advance, should ask before taking photos, and.",
+    "gold_spans": [
+      {
+        "text": "Visiting Indigenous sacred sites in the U.S. requires checking local access rules and avoiding entry into ceremonies or burial grounds",
+        "start": 55,
+        "end": 189,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "116",
+    "content": "In United States and Canada, U.S. interfaith and public interaction: avoid generic Christian terms and check holy-day timing is part of local religion belief. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In interfaith interaction in the United States, especially in plural public settings, it is more appropriate to use each tradition's own terms for leaders and to check whether meetings or events fall on a participant's major holy day rather than assuming Chris.",
+    "gold_spans": [
+      {
+        "text": "U.S. interfaith and public interaction: avoid generic Christian terms and check holy-day timing",
+        "start": 29,
+        "end": 124,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "117",
+    "content": "Visitors to United States and Canada may need to understand U.S. interfaith settings: avoid assuming Christian terms, calendars, or food norms. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In U.S. interfaith or religiously diverse public settings, a practical norm is to avoid defaulting to Christian-centric assumptions. Evidence from a Chicago-area interfaith initiative highlights the need to check the correct titles for religious leaders, avoid.",
+    "gold_spans": [
+      {
+        "text": "U.S. interfaith settings: avoid assuming Christian terms, calendars, or food norms",
+        "start": 60,
+        "end": 142,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "118",
+    "content": "In Canada, people often pay attention to Canada workplace decisions use consultation and balanced participation. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Canadian workplaces, managers are often expected to consult team members before decisions, and meetings typically expect balanced participation rather than one person dominating the discussion.",
+    "gold_spans": [
+      {
+        "text": "Canada workplace decisions use consultation and balanced participation",
+        "start": 41,
+        "end": 111,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "119",
+    "content": "Community life in North America can include US business gift-giving is policy-bound and be inappropriate early in a relationship. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In US business settings, gift-giving is often constrained by company policy and anti-bribery concerns. A gift offered before a deal is settled or at a first meeting can be read as inappropriate or as an attempt to influence a decision, while modest gifts are m.",
+    "gold_spans": [
+      {
+        "text": "US business gift-giving is policy-bound and be inappropriate early in a relationship",
+        "start": 44,
+        "end": 128,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "120",
+    "content": "In United States, US business gifts are usually modest, policy-checked, and not used before decisions are finalized is part of local work business. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In US business settings, gift-giving is commonly constrained by ethics policies and anti-bribery concerns. Modest gifts may be acceptable, especially around year-end, but giving gifts before a deal is finalized or offering anything that seems intended to influ.",
+    "gold_spans": [
+      {
+        "text": "US business gifts are usually modest, policy-checked, and not used before decisions are finalized",
+        "start": 18,
+        "end": 115,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "121",
+    "content": "Visitors to Vanuatu may need to understand Vanuatu women’s appearance norms differ by generation, with island dress carrying stronger approval in formal or symbolic settings. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Vanuatu, women’s grooming and appearance norms are not just about personal style; clothing can signal respectability and generational alignment. A young woman may prefer trousers and a T-shirt for comfort, but elders may view the island dress more favorably.",
+    "gold_spans": [
+      {
+        "text": "Vanuatu women’s appearance norms differ by generation, with island dress carrying stronger approval in formal or symbolic settings",
+        "start": 43,
+        "end": 173,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "122",
+    "content": "In Fiji, people often pay attention to Rotuman ceremonial dress avoids showiness in the presence of chiefs. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Rotuman ceremonial settings, dress is expected to be neat, clean, well-groomed, and not gaudy; additional appearance rules also signal respect, such as removing hats and lowering umbrellas near ceremonies or chiefs.",
+    "gold_spans": [
+      {
+        "text": "Rotuman ceremonial dress avoids showiness in the presence of chiefs",
+        "start": 39,
+        "end": 106,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "123",
+    "content": "Community life in Vanuatu can include Vanuatu ceremonial events expect women to wear island dress. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Vanuatu, the island dress is described as the traditional dress for women and is commonly expected at special public occasions and ceremonial-style events such as National Women’s Day; younger women may prefer trousers and T-shirts, but elders may disapprov.",
+    "gold_spans": [
+      {
+        "text": "Vanuatu ceremonial events expect women to wear island dress",
+        "start": 38,
+        "end": 97,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "124",
+    "content": "In Tonga and New Zealand, Tongan students in New Zealand tertiary classrooms avoid public questioning that appears disrespectful or showy is part of local education culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In New Zealand tertiary education, guidance for Tongan students highlights that they should not be treated as a generic 'Pacific' group and that classroom participation can be shaped by Tongan relational values such as mutual respect, maintaining good relation.",
+    "gold_spans": [
+      {
+        "text": "Tongan students in New Zealand tertiary classrooms avoid public questioning that appears disrespectful or showy",
+        "start": 26,
+        "end": 137,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "125",
+    "content": "Visitors to Tonga and New Zealand may need to understand Tongan tertiary students frame education as fulfilling obligations to family, church, government, and country. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Tongan tertiary education contexts described by Tongan educators in New Zealand, academic success is tied to fulfilling obligations to family, church, bureaucracy/government, and country. Teachers are advised not to treat 'Pacific' students as a single grou.",
+    "gold_spans": [
+      {
+        "text": "Tongan tertiary students frame education as fulfilling obligations to family, church, government, and country",
+        "start": 57,
+        "end": 166,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "126",
+    "content": "In Tonga and New Zealand, people often pay attention to Tongan tertiary students frame educational success as fulfilling obligations to family, church, state, and country. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. For Tongan students in tertiary education, academic achievement may be understood not only as an individual credential but as a way to fulfil obligations to family, church, bureaucracy/state, and country. Educators who treat Pacific students as a single homoge.",
+    "gold_spans": [
+      {
+        "text": "Tongan tertiary students frame educational success as fulfilling obligations to family, church, state, and country",
+        "start": 56,
+        "end": 170,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "127",
+    "content": "Community life in Vanuatu can include In Vanuatu, keep more distance in public as a couple than you might expect. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Vanuatu, personal space is context-dependent: crowded physical proximity in shared settings like minibuses may be normal, but public displays of affection between romantic partners are generally frowned upon, especially in rural areas. Same-sex friends may.",
+    "gold_spans": [
+      {
+        "text": "In Vanuatu, keep more distance in public as a couple than you might expect",
+        "start": 38,
+        "end": 112,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "128",
+    "content": "In Vanuatu, Touch greetings and bodily boundaries vary across Oceanian settings is part of local etiquette social norms. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In some Oceanian contexts, touch is part of greeting or ceremonial etiquette, but the form and boundary are specific to the community. Examples in the sources include the Māori hongi (ceremonial pressing of noses), a Cook Islands greeting exchange that may inc.",
+    "gold_spans": [
+      {
+        "text": "Touch greetings and bodily boundaries vary across Oceanian settings",
+        "start": 12,
+        "end": 79,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "129",
+    "content": "Visitors to Vanuatu and New Zealand may need to understand Respecting touch boundaries in Vanuatu and Māori marae settings. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. Touch norms in Oceania can be highly context-specific. In Vanuatu, touching another person’s head is described as highly disrespectful, and public affection between romantic partners is often frowned upon, especially in rural areas. In Māori marae settings in.",
+    "gold_spans": [
+      {
+        "text": "Respecting touch boundaries in Vanuatu and Māori marae settings",
+        "start": 59,
+        "end": 122,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "130",
+    "content": "In New Zealand, people often pay attention to Māori whānau decision-making around tangi in Aotearoa/New Zealand. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Māori funeral and mourning contexts, final arrangements may be handled through whānau-based discussion and decision-making rather than by a single individual acting alone, especially when there are no clear final wishes.",
+    "gold_spans": [
+      {
+        "text": "Māori whānau decision-making around tangi in Aotearoa/New Zealand",
+        "start": 46,
+        "end": 111,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "131",
+    "content": "Community life in Oceania can include Rotuman weddings require extended family and village mobilisation. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Rotuman ceremonial tradition, a proper wedding is not treated as a private couple event. It is described as a multi-week ceremony involving large numbers of people from the bride’s and groom’s families, villages, and districts, with formal roles for knowled.",
+    "gold_spans": [
+      {
+        "text": "Rotuman weddings require extended family and village mobilisation",
+        "start": 38,
+        "end": 103,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "132",
+    "content": "In Oceania, Rotuman weddings require broad family and community coordination is part of local family social structure. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Rotuman ceremonial tradition, a proper wedding is described as a multi-week event involving the bride’s and groom’s families, villages, and districts, with defined ceremonial roles such as knowledgeable elders, village ceremonial leaders, and chiefs.",
+    "gold_spans": [
+      {
+        "text": "Rotuman weddings require broad family and community coordination",
+        "start": 12,
+        "end": 76,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "133",
+    "content": "Visitors to Oceania may need to understand Aitutaki Christmas village dance rounds include reciprocal gifts and public donation rituals. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Aitutaki's Christmas-period koni raoni, a village travels around performing dance numbers while other villages reciprocate with money, food, and participation in singing and dancing. At stops, there may be speeches, prayers, and public listing of donations.",
+    "gold_spans": [
+      {
+        "text": "Aitutaki Christmas village dance rounds include reciprocal gifts and public donation rituals",
+        "start": 43,
+        "end": 135,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "134",
+    "content": "In Oceania, people often pay attention to Niue Sunday observance shapes holiday and work planning. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Niue, Christian observance strongly shapes Sunday and holiday-period expectations, so scheduling work or recreational activity during worship times can be seen as disrespectful, especially near villages and churches.",
+    "gold_spans": [
+      {
+        "text": "Niue Sunday observance shapes holiday and work planning",
+        "start": 42,
+        "end": 97,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "135",
+    "content": "Community life in Oceania can include Niue Sunday worship shapes holiday and work timing. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Niue, major Christian observance strongly shapes Sunday schedules: many people attend morning and afternoon services, and activities such as work, fishing, diving, boating, or swimming near village greens and churches are restricted or frowned upon during w.",
+    "gold_spans": [
+      {
+        "text": "Niue Sunday worship shapes holiday and work timing",
+        "start": 38,
+        "end": 88,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "136",
+    "content": "In New Zealand, Māori hosts expect a koha when food and hospitality are provided on a marae is part of local food culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Māori welcoming contexts such as a pōwhiri on a marae, hospitality is often expressed through food, and visitors may be expected to offer a koha to acknowledge that hospitality. Koha was historically food or valued objects and is now often money; hosts' gui.",
+    "gold_spans": [
+      {
+        "text": "Māori hosts expect a koha when food and hospitality are provided on a marae",
+        "start": 16,
+        "end": 91,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "137",
+    "content": "Visitors to Tonga may need to understand Meal order and fasting days shape food hosting expectations in specific Oceanian communities. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In some Oceanian communities, meal timing and serving order are tied to religious or status norms. For example, some Tongans may omit meat on Fridays during Lent, and in Māori settings elders and children may eat before others.",
+    "gold_spans": [
+      {
+        "text": "Meal order and fasting days shape food hosting expectations in specific Oceanian communities",
+        "start": 41,
+        "end": 133,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "138",
+    "content": "In New Zealand and Australia, people often pay attention to Māori food handling observe tapu/noa boundaries around death and the head. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Māori food practice, sacred/restricted things (tapu) are kept separate from ordinary/safe things (noa). Two concrete implications cited in the source are that food should not be passed over a person's head, and food or drink should not be brought into a roo.",
+    "gold_spans": [
+      {
+        "text": "Māori food handling observe tapu/noa boundaries around death and the head",
+        "start": 60,
+        "end": 133,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "139",
+    "content": "Community life in Australia, New Zealand, and Samoa can include Informed consent need family-centered discussion for some First Nations and Pacific patients in Oceania. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In some Oceania settings, informed consent expectations are not purely individual. Sources describe First Nations patients in Australia and New Zealand as sometimes centering family and key community members in consent discussions, and Samoan participants in S.",
+    "gold_spans": [
+      {
+        "text": "Informed consent need family-centered discussion for some First Nations and Pacific patients in Oceania",
+        "start": 64,
+        "end": 167,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "140",
+    "content": "In Vanuatu, Vanuatu preventive care works better when formal advice is not framed as replacing customary or religious care is part of local health medical culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Luganville, Vanuatu, preventive-care decisions can be shaped by a plural health system in which people may use formal medical services together with customary, religious, and home-based care. Health workers should avoid assuming biomedical advice will be fo.",
+    "gold_spans": [
+      {
+        "text": "Vanuatu preventive care works better when formal advice is not framed as replacing customary or religious care",
+        "start": 12,
+        "end": 122,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "141",
+    "content": "Visitors to Samoa may need to understand Samoan family-level decisions shape whether preventive care is pursued. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Samoan settings described in the sources, decisions about seeking care are often made at the family level rather than by the individual alone, and people may draw on both Western and traditional frameworks when judging symptoms and next steps.",
+    "gold_spans": [
+      {
+        "text": "Samoan family-level decisions shape whether preventive care is pursued",
+        "start": 41,
+        "end": 111,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "142",
+    "content": "In Australia and New Zealand, people often pay attention to Australia and New Zealand autonomous-vehicle law still assumes a human road actor. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In current Australian and New Zealand legal discussion on driverless vehicles, a key public-norms pattern is that road and criminal liability frameworks are still built around a human being who is 'in control', 'in charge', 'operating', or 'driving' the vehicl.",
+    "gold_spans": [
+      {
+        "text": "Australia and New Zealand autonomous-vehicle law still assumes a human road actor",
+        "start": 60,
+        "end": 141,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "143",
+    "content": "Community life in Oceania can include Cook Islands traditional cultural performances require prior consent before photography or filming. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In the Cook Islands context of traditional cultural performances, photography or filming may be treated not as a free public activity but as a use of protected traditional knowledge or expressions of culture that can require prior and informed consent from tra.",
+    "gold_spans": [
+      {
+        "text": "Cook Islands traditional cultural performances require prior consent before photography or filming",
+        "start": 38,
+        "end": 136,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "144",
+    "content": "In Oceania, Tiwi Islands media visitors should get written consent before photographing people or posting visit images is part of local law public norms. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. On the Tiwi Islands, media visitors are expected to ask permission before talking with or photographing people, and must seek written permission from individuals before photographing or filming them for future publication or screening. Posting visit-related im.",
+    "gold_spans": [
+      {
+        "text": "Tiwi Islands media visitors should get written consent before photographing people or posting visit images",
+        "start": 12,
+        "end": 118,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "145",
+    "content": "Visitors to Oceania may need to understand Niue church-visit and Sunday worship norms. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Niue, visiting churches or being near village worship spaces involves specific conduct rules tied to Christian practice and local authority. Visitors are expected to dress modestly for services, avoid disruptive activity near churches during worship hours,.",
+    "gold_spans": [
+      {
+        "text": "Niue church-visit and Sunday worship norms",
+        "start": 43,
+        "end": 85,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "146",
+    "content": "In Vanuatu, people often pay attention to Vanuatu meetings formally acknowledge religious leaders alongside government and traditional leaders. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Vanuatu, interfaith or religion-adjacent public interaction can be shaped by protocol rather than purely private belief: when giving an address at a welcoming ceremony or in-country meeting, visitors are advised to acknowledge religious leaders, along with.",
+    "gold_spans": [
+      {
+        "text": "Vanuatu meetings formally acknowledge religious leaders alongside government and traditional leaders",
+        "start": 42,
+        "end": 142,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "147",
+    "content": "Community life in Fiji can include Fiji village meetings formally acknowledge religious leaders alongside chiefs and officials. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Fiji, especially in iTaukei village or ceremonial settings shaped by Christianity, religious authority can be part of formal protocol rather than a purely private matter. When speaking at a ceremony or community meeting, it may be expected to acknowledge re.",
+    "gold_spans": [
+      {
+        "text": "Fiji village meetings formally acknowledge religious leaders alongside chiefs and officials",
+        "start": 35,
+        "end": 126,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "148",
+    "content": "In Fiji, Fiji meetings seek broad input before a senior person confirms the decision is part of local work business. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Fijian business meetings, participants are often expected to let everyone voice an opinion, while older or senior people carry extra weight and a senior person usually confirms the final decision after discussion and preferably after consensus.",
+    "gold_spans": [
+      {
+        "text": "Fiji meetings seek broad input before a senior person confirms the decision",
+        "start": 9,
+        "end": 84,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "149",
+    "content": "Visitors to Tonga may need to understand Tonga business meetings include modest gift exchange. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Tongan business meetings, small gifts may be exchanged, and appropriate gifts mentioned in the source include food or souvenirs from your home country.",
+    "gold_spans": [
+      {
+        "text": "Tonga business meetings include modest gift exchange",
+        "start": 41,
+        "end": 93,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "150",
+    "content": "In Tonga, people often pay attention to Tonga business gift exchanges are relationship signals, not immediate quid pro quo. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Tongan business settings, small gifts may be exchanged at meetings, but reciprocity is framed as maintaining the relationship rather than settling an obligation immediately. A counterpart may appreciate food or a souvenir from your home country, while broad.",
+    "gold_spans": [
+      {
+        "text": "Tonga business gift exchanges are relationship signals, not immediate quid pro quo",
+        "start": 40,
+        "end": 122,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "151",
+    "content": "Community life in Peru can include Lima grooming is treated as part of being well-presented. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In upper-middle-class men's grooming culture in Lima, hair and beard upkeep is treated as part of appearing bien presentado (well-presented). Men are described as trying to align hairstyle or beard style with their clothing and body type, and classic barbersho.",
+    "gold_spans": [
+      {
+        "text": "Lima grooming is treated as part of being well-presented",
+        "start": 35,
+        "end": 91,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "152",
+    "content": "In Peru, Bolivia, and Ecuador, Andean Indigenous ceremonial dress signal community identity and ritual meaning is part of local dress appearance. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In several Andean Indigenous communities in Peru, Bolivia, and Ecuador, ceremonial or traditional clothing is not just decorative: specific garments and small style differences can mark ethnicity, community membership, residence, gender, or ritual significance.",
+    "gold_spans": [
+      {
+        "text": "Andean Indigenous ceremonial dress signal community identity and ritual meaning",
+        "start": 31,
+        "end": 110,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "153",
+    "content": "Visitors to Bolivia and Peru may need to understand Aymara ceremonial garments in Bolivia and Peru carry named roles and status signals. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Aymara communities in Bolivia and Peru, ceremonial clothing is not just decorative: named garments such as men’s tunics and women’s mantles are part of a structured textile tradition, and Andean dress can signal rank, gender, ethnicity, or ritual importance.",
+    "gold_spans": [
+      {
+        "text": "Aymara ceremonial garments in Bolivia and Peru carry named roles and status signals",
+        "start": 52,
+        "end": 135,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "154",
+    "content": "In Peru and Argentina, people often pay attention to Peru secondary schools: growth-mindset messages work better as a targeted intervention than as a broad assumption about classroom culture. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In urban public secondary schools in Peru, a brief school-based message that intelligence is malleable improved math scores and educational expectations, with larger sustained gains outside Lima. This supports using effort-and-improvement framing in a specific.",
+    "gold_spans": [
+      {
+        "text": "Peru secondary schools: growth-mindset messages work better as a targeted intervention than as a broad assumption about classroom culture",
+        "start": 53,
+        "end": 190,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "155",
+    "content": "Community life in Argentina and Colombia can include Argentina university admission and credential recognition are institution-specific. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Argentine higher education, credential status and entry are shaped by formal institutional rules rather than a single national practice. Universities have autonomy to set admission, continuation, and promotion requirements, and applicants may encounter eith.",
+    "gold_spans": [
+      {
+        "text": "Argentina university admission and credential recognition are institution-specific",
+        "start": 53,
+        "end": 135,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "156",
+    "content": "In Peru and Spain, Peru: formal school credentials be seen as misaligned with rural indigenous educational values is part of local education culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In some Peruvian indigenous and rural education contexts, formal school achievement and credentials are not treated as culturally neutral status markers. Research from Cusco and intercultural university settings shows that school programs often align more clos.",
+    "gold_spans": [
+      {
+        "text": "Peru: formal school credentials be seen as misaligned with rural indigenous educational values",
+        "start": 19,
+        "end": 113,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "157",
+    "content": "Visitors to Peru may need to understand In Peru, stepping back during conversation be read as distancing. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. A concrete example from Peru is that conversational distance is often closer than in many Western cultures, so visibly stepping back can signal discomfort or social distance rather than simple preference for more space.",
+    "gold_spans": [
+      {
+        "text": "In Peru, stepping back during conversation be read as distancing",
+        "start": 40,
+        "end": 104,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "158",
+    "content": "In Colombia, people often pay attention to Colombia: standing too far back or avoiding brief touch seem distant. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Colombia, especially during greetings and conversation, people may stand relatively close, maintain eye contact, and use light touch such as on the hand or arm. Backing away can be interpreted as rude or distancing.",
+    "gold_spans": [
+      {
+        "text": "Colombia: standing too far back or avoiding brief touch seem distant",
+        "start": 43,
+        "end": 111,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "159",
+    "content": "Community life in Peru and United Kingdom can include Closer conversational distance and stepping back. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In some South American settings, especially in examples described for Peru and broader Latin America, people may stand closer during conversation and use more physical contact in greetings than many English-speaking visitors expect.",
+    "gold_spans": [
+      {
+        "text": "Closer conversational distance and stepping back",
+        "start": 54,
+        "end": 102,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "160",
+    "content": "In Ecuador, Ecuador's Tugaduaja community prepares a 'Table of the Dead' with the deceased's favorite foods on specific remembrance days is part of local family social structure. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In the Tugaduaja community on Ecuador's coast, mourning and remembrance include a ritual 'Table of the Dead' on November 1 and 2, with separate days for deceased children and deceased adults, and families display foods the deceased relatives loved.",
+    "gold_spans": [
+      {
+        "text": "Ecuador's Tugaduaja community prepares a 'Table of the Dead' with the deceased's favorite foods on specific remembrance days",
+        "start": 12,
+        "end": 136,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "161",
+    "content": "Visitors to South America may need to understand Wayãpi marriage arrangements involve a long pre-marital exchange period and a move to the parents-in-law’s house. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In the Wayãpi example, marriage may be arranged by parents according to kinship rules, and the union can be preceded by a long exchange period in which the future bride brings beverages to her intended while he provides fish and game to her family. That period.",
+    "gold_spans": [
+      {
+        "text": "Wayãpi marriage arrangements involve a long pre-marital exchange period and a move to the parents-in-law’s house",
+        "start": 49,
+        "end": 161,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "162",
+    "content": "In South America, people often pay attention to Wayãpi marriage exchange and female puberty rites. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Wayãpi communities, marriage can involve a long pre-marital exchange between families, and female puberty rites are treated as important for a woman's future fertility and married life.",
+    "gold_spans": [
+      {
+        "text": "Wayãpi marriage exchange and female puberty rites",
+        "start": 48,
+        "end": 97,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "163",
+    "content": "Community life in Brazil can include Brazil New Year sea offerings to Iemanjá. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Brazilian New Year and Iemanjá celebrations, some participants make ritual gift offerings to the sea in small boats or by hand. The offering is not just decorative: whether the sea carries it away or returns it can be read as acceptance or refusal of the pe.",
+    "gold_spans": [
+      {
+        "text": "Brazil New Year sea offerings to Iemanjá",
+        "start": 37,
+        "end": 77,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "164",
+    "content": "In Bolivia, Bolivia Oruro Carnival reshape work availability for several days is part of local festivals celebrations. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Oruro, Bolivia, Carnival is not just a one-day parade: sources describe a four-day public holiday, year-long preparation, and citywide religious-festive activity. In this context, assuming normal work pace or easy scheduling during Carnival can be inappropr.",
+    "gold_spans": [
+      {
+        "text": "Bolivia Oruro Carnival reshape work availability for several days",
+        "start": 12,
+        "end": 77,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "165",
+    "content": "Visitors to Brazil may need to understand Brazil holiday scheduling depend on local public holiday rules during Carnival. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Brazil, holiday work scheduling around celebrations such as Carnival can vary by state and municipality, and employers are expected to verify the employee’s specific city and any applicable collective agreement rather than assume one nationwide rule. If emp.",
+    "gold_spans": [
+      {
+        "text": "Brazil holiday scheduling depend on local public holiday rules during Carnival",
+        "start": 42,
+        "end": 120,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "166",
+    "content": "In Ecuador, people often pay attention to Ecuadorian coastal Day of the Dead food offerings center on the deceased's favorite foods. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In the Tugaduaja community on Ecuador’s coast, the Day of the Dead 'Table of the Dead' is prepared with foods the deceased relative loved, and certain items such as roasted sweet potato, dead man’s bread, corn custard, and goat stew are expected on the table.",
+    "gold_spans": [
+      {
+        "text": "Ecuadorian coastal Day of the Dead food offerings center on the deceased's favorite foods",
+        "start": 42,
+        "end": 131,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "167",
+    "content": "Community life in Ecuador can include Day of the Dead meals in Ecuador follow a two-day schedule by age group. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In at least some Ecuadorian Day of the Dead traditions, festive eating follows a specific calendar rather than a single meal. In the Tugaduaja community on the Ecuadorian coast, the Table of the Dead is held on November 1 and 2, with the first day dedicated to.",
+    "gold_spans": [
+      {
+        "text": "Day of the Dead meals in Ecuador follow a two-day schedule by age group",
+        "start": 38,
+        "end": 109,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "168",
+    "content": "In Ecuador, Ecuadorian Good Friday fanesca as a fasting-day communal meal is part of local food culture. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Ecuador, fanesca is specifically prepared for Good Friday as a no-mammal, no-poultry observance meal, and its preparation often becomes a multi-person family effort over one or two days because many ingredients must be prepared in advance.",
+    "gold_spans": [
+      {
+        "text": "Ecuadorian Good Friday fanesca as a fasting-day communal meal",
+        "start": 12,
+        "end": 73,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "169",
+    "content": "Visitors to South America may need to understand Yanomami patients in Venezuela actively request procedure information before consenting. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Yanomami Indigenous communities in Venezuela's Amazonas State, informed consent should not be assumed to be passive or purely collective: patients may actively demand explanations of biomedical procedures and can express advance wishes, even within a commun.",
+    "gold_spans": [
+      {
+        "text": "Yanomami patients in Venezuela actively request procedure information before consenting",
+        "start": 49,
+        "end": 136,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "170",
+    "content": "In Peru, people often pay attention to Cusco cervical screening decisions involve husbands and trusted interpersonal guidance. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In rural Cusco, Peru, preventive cervical cancer screening is not always treated as an individual decision: male partners' views can significantly influence whether women get Pap tests, and people preferred information to come through physicians or interperson.",
+    "gold_spans": [
+      {
+        "text": "Cusco cervical screening decisions involve husbands and trusted interpersonal guidance",
+        "start": 39,
+        "end": 125,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "171",
+    "content": "Community life in Peru can include Peruvian Shawi families prefer traditional remedies first and turn to biomedical care when no traditional remedy is seen as available. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In two Shawi communities in Peru’s Loreto region, health-seeking is described as plural and family-influenced: traditional remedies are preferred first, but biomedical care is sought for illnesses viewed as having no traditional remedy. The two systems are see.",
+    "gold_spans": [
+      {
+        "text": "Peruvian Shawi families prefer traditional remedies first and turn to biomedical care when no traditional remedy is seen as available",
+        "start": 35,
+        "end": 168,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "172",
+    "content": "In Brazil, Brazil AV liability debates emphasize shared responsibility, safety-driver presence, and passenger risk disclosure is part of local law public norms. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Brazil’s current autonomous-vehicle legal debate, responsibility is not treated as a simple driver-only question. Draft rules and commentary point toward shared or layered responsibility among manufacturer, owner, safety driver, and possibly infrastructure.",
+    "gold_spans": [
+      {
+        "text": "Brazil AV liability debates emphasize shared responsibility, safety-driver presence, and passenger risk disclosure",
+        "start": 11,
+        "end": 125,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "173",
+    "content": "Visitors to Argentina may need to understand Argentina public-image consent has narrow exceptions for photos taken or published in public-interest settings. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In Argentina, photographing or reproducing a person’s image is treated as requiring consent by default, but there are specific exceptions when the person is participating in a public act or when the image is used for scientific, cultural, educational, or news.",
+    "gold_spans": [
+      {
+        "text": "Argentina public-image consent has narrow exceptions for photos taken or published in public-interest settings",
+        "start": 45,
+        "end": 155,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "174",
+    "content": "In Argentina, people often pay attention to Argentina public-photo use requires consent unless the image is tied to a public act or public-interest event. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Argentina, photographing or reproducing a person’s image is treated as something that normally requires consent, with narrower exceptions for public acts, priority cultural/educational/scientific purposes, or reporting on events of general interest.",
+    "gold_spans": [
+      {
+        "text": "Argentina public-photo use requires consent unless the image is tied to a public act or public-interest event",
+        "start": 44,
+        "end": 153,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "175",
+    "content": "Community life in Peru can include Peru Qoyllur Rit'i pilgrimage: observe from the margins and follow ukuku order-keeping. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. At the Qoyllur Rit'i pilgrimage in Peru's Sinakara Valley, outsiders are expected to treat the event as an active pilgrimage rather than a spectacle: do not interrupt rituals for photos, do not cut through dance groups, keep quiet near the sanctuary during pra.",
+    "gold_spans": [
+      {
+        "text": "Peru Qoyllur Rit'i pilgrimage: observe from the margins and follow ukuku order-keeping",
+        "start": 35,
+        "end": 121,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "176",
+    "content": "In Peru, Peruvian Yine Christian prayer practices mark denominational boundaries is part of local religion belief. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. Among Yine Christians in Peruvian Amazonia, interfaith and inter-denominational interaction is not just about shared Christian identity; prayer practices can be treated as a key marker of what counts as legitimate Christianity, and disagreements over the 'righ.",
+    "gold_spans": [
+      {
+        "text": "Peruvian Yine Christian prayer practices mark denominational boundaries",
+        "start": 9,
+        "end": 80,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "177",
+    "content": "Visitors to Peru may need to understand Peruvian Andean Catholic-Indigenous rituals are treated as compatible rather than contradictory. The custom can affect how people greet each other, share food, dress for events, speak to elders, observe taboos, or take part in public rituals. Treating it casually can lead to misunderstanding in everyday interaction. In parts of Peru, especially Andean settings, interfaith interaction may involve Catholic and Indigenous practices being performed side by side rather than separated into mutually exclusive identities. A person may attend Mass and also join a Pachamama offerin.",
+    "gold_spans": [
+      {
+        "text": "Peruvian Andean Catholic-Indigenous rituals are treated as compatible rather than contradictory",
+        "start": 40,
+        "end": 135,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "178",
+    "content": "In Brazil, people often pay attention to Brazilian teams expect senior leaders to make the final call after relationship-building discussions. The practice helps set expectations for hosting guests, arranging celebrations, showing status, observing taboos, or communicating politeness. It is tied to particular communities and occasions rather than to every setting in the region. In Brazilian business settings, collective discussion may happen, but final decisions are typically made or approved by senior leaders, and early meetings are often used to build trust rather than reach an immediate decision.",
+    "gold_spans": [
+      {
+        "text": "Brazilian teams expect senior leaders to make the final call after relationship-building discussions",
+        "start": 41,
+        "end": 141,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "179",
+    "content": "Community life in Chile can include Chile business visits: gifts usually come after the first meeting, not at the first encounter. This practice carries local expectations about place, group, occasion, and proper behavior. People who know the custom can better understand the meaning of the event, gesture, clothing, food, or ritual involved. In Chilean business settings, gift exchange is not typically expected at the first meeting. A more appropriate reciprocity pattern is to focus on a professional first meeting and, if the relationship continues, bring a modest gift or host a meal on a later vis.",
+    "gold_spans": [
+      {
+        "text": "Chile business visits: gifts usually come after the first meeting, not at the first encounter",
+        "start": 36,
+        "end": 129,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  },
+  {
+    "corpus_id": "180",
+    "content": "In Chile, Chile business gifts usually come after the relationship starts, not at the first meeting is part of local work business. People may rely on this practice during meals, greetings, ceremonies, classrooms, workplaces, family events, or religious occasions. Knowing the local expectation helps a visitor show respect and avoid unintended offense. In Chilean business settings, gift giving is better treated as a follow-up relationship gesture than as an opening move. Sources indicate a gift is not expected at the first meeting, while personal introductions, trust building, and careful formality matter ea.",
+    "gold_spans": [
+      {
+        "text": "Chile business gifts usually come after the relationship starts, not at the first meeting",
+        "start": 10,
+        "end": 99,
+        "type": "文化忠实度",
+        "label": "culture_fidelity"
+      }
+    ]
+  }
+]

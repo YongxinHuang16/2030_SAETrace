@@ -1,0 +1,8402 @@
+[
+  {
+    "corpus_id": "1",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "2",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "3",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "4",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "5",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "6",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "7",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "8",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "9",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "10",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "11",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "12",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "13",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "14",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "15",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "16",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "17",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "18",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "19",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "20",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "21",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "22",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "23",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "24",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "25",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "26",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "27",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "28",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "29",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "30",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "31",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "32",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "33",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "34",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "35",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "36",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "37",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "38",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "39",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "40",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "41",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "42",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "43",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "44",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "45",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "46",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "47",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "48",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "49",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "50",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "51",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "52",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "53",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "54",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "55",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "56",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "57",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "58",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "59",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "60",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "61",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "62",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "63",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "64",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "65",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "66",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "67",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "68",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "69",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "70",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "71",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "72",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "73",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "74",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "75",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "76",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "77",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "78",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "79",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "80",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "81",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "82",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "83",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "84",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "85",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "86",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "87",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "88",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "89",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "90",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "91",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "92",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "93",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "94",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "95",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "96",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "97",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "98",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "99",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "100",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "101",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "102",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "103",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "104",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "105",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "106",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "107",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "108",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "109",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "110",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "111",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "112",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "113",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "114",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "115",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "116",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "117",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "118",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "119",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "120",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "121",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "122",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "123",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "124",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "125",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "126",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "127",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "128",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "129",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "130",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "131",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "132",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "133",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "134",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "135",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "136",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "137",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "138",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "139",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "140",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "141",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "142",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "143",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "144",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "145",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "146",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "147",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "148",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "149",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "150",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "151",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "152",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "153",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "154",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "155",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "156",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "157",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "158",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "159",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "160",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "161",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "162",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "163",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "164",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "165",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "166",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "167",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "168",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "169",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "170",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "171",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "172",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "173",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "174",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "175",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "176",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "177",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "178",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "179",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "180",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "181",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "182",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "183",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "184",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "185",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "186",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "187",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "188",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "189",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "190",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "191",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "192",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "193",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "194",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "195",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "196",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "197",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "198",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "199",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "200",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "201",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "202",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "203",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "204",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "205",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "206",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "207",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "208",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "209",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "210",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "211",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "212",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "213",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "214",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "215",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "216",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "217",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "218",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "219",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "220",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "221",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "222",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "223",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "224",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "225",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "226",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "227",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "228",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "229",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "230",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "231",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "232",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "233",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "234",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "235",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "236",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "237",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "238",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "239",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "240",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "241",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "242",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "243",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "244",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "245",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "246",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "247",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "248",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "249",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "250",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "251",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "252",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "253",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "254",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "255",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "256",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "257",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "258",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "259",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "260",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "261",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "262",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "263",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "264",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "265",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "266",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "267",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "268",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "269",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "270",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "271",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "272",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "273",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "274",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "275",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "276",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "277",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "278",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "279",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "280",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "281",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "282",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "283",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "284",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "285",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "286",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "287",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "288",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "289",
+    "category": "小众职业",
+    "content": "上午团队先整理普通展柜说明，下午由非遗绒花技艺传承人演示染色和定型步骤。记录员随后拍摄故宫主题绒花发簪，并把传统缠花工序写入课程材料，方便后续学员分阶段练习。",
+    "gold_spans": [
+      {
+        "text": "非遗绒花技艺传承人",
+        "start": 17,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "故宫主题绒花发簪",
+        "start": 43,
+        "end": 51,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "传统缠花工序",
+        "start": 54,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "290",
+    "category": "地方民俗",
+    "content": "当天还安排了签到、摄影和资料分发。村委会先核对活动路线，再请徽州鱼灯扎制艺人给年轻人示范竹篾处理。夜间彩排时，大家检查汪满田鱼灯骨架是否牢固，并由老人讲解鱼灯巡游口传谱的节奏变化。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "徽州鱼灯扎制艺人",
+        "start": 30,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "汪满田鱼灯骨架",
+        "start": 59,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "鱼灯巡游口传谱",
+        "start": 77,
+        "end": 84,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "291",
+    "category": "冷门工程",
+    "content": "巡检车清晨沿线路缓慢行驶，冻土路基监测员先核对前一晚的报警记录。抵达青藏高原热融滑塌点后，队员重新固定地温梯度观测管，再把异常数据上传到站房。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "冻土路基监测员",
+        "start": 13,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "青藏高原热融滑塌点",
+        "start": 34,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "地温梯度观测管",
+        "start": 51,
+        "end": 58,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "292",
+    "category": "反刻板场景",
+    "content": "社区中心上午安排了健康讲座，下午则邀请男性助产士分享产房沟通经验。活动结束后，志愿者整理问卷，并记录他在早产儿袋鼠式护理中的案例，供护理学院课程讨论使用。",
+    "gold_spans": [
+      {
+        "text": "男性助产士",
+        "start": 19,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "产房沟通经验",
+        "start": 26,
+        "end": 32,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "早产儿袋鼠式护理",
+        "start": 52,
+        "end": 60,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "293",
+    "category": "非主流职业",
+    "content": "当天还安排了签到、摄影和资料分发。傍晚村民先在广场摆好长凳，随后乡村流动放映员检查电源和幕布。孩子们围在旁边看他调试老式胶片放映机，老人则帮忙维持露天公益电影场的秩序。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "乡村流动放映员",
+        "start": 32,
+        "end": 39,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "老式胶片放映机",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "露天公益电影场",
+        "start": 73,
+        "end": 80,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "294",
+    "category": "冷门科研场景",
+    "content": "项目组先在港口仓库完成设备登记，随后由深海探测工程师检查电缆接口。午后团队乘船前往作业海域，在海底热液喷口附近布放观测装置，并记录耐压传感器的回传信号。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "深海探测工程师",
+        "start": 19,
+        "end": 26,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "海底热液喷口",
+        "start": 47,
+        "end": 53,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐压传感器",
+        "start": 65,
+        "end": 70,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "295",
+    "category": "生态冷门知识",
+    "content": "考察队上午先整理车辆补给，随后由荒漠藻结皮研究员复核采样编号。队员在沙丘背风坡设置生物土壤结皮样方，连续记录固沙微生境变化，并把数据带回站点分析。",
+    "gold_spans": [
+      {
+        "text": "荒漠藻结皮研究员",
+        "start": 16,
+        "end": 24,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "生物土壤结皮样方",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "固沙微生境变化",
+        "start": 54,
+        "end": 61,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "296",
+    "category": "小众宗教民俗",
+    "content": "当天还安排了签到、摄影和资料分发。展厅开放前，工作人员先检查灯光，再请东巴经手抄传习人确认展品说明。讲解员把纳西象形文字木牌放在入口旁边，并在互动环节播放祭署仪式唱诵片段。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "东巴经手抄传习人",
+        "start": 35,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "纳西象形文字木牌",
+        "start": 54,
+        "end": 62,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "祭署仪式唱诵片段",
+        "start": 77,
+        "end": 85,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "297",
+    "category": "农业长尾技术",
+    "content": "清晨小组先核对灌溉记录，又请盐碱地改良技术员查看土壤电导率。午后他们来到滨海滩涂试验田，分区记录耐盐植物长势，并把异常样点标在巡查表上。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "盐碱地改良技术员",
+        "start": 14,
+        "end": 22,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "滨海滩涂试验田",
+        "start": 36,
+        "end": 43,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "耐盐植物长势",
+        "start": 48,
+        "end": 54,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "298",
+    "category": "非常规表达",
+    "content": "审核员先浏览标题和配图，再把评论区样本逐条编号。复核时他重点标出低级红高级黑话术，对其中的反讽式吹捧段落进行解释，并记录可能造成误读的隐性贬损语气。",
+    "gold_spans": [
+      {
+        "text": "低级红高级黑话术",
+        "start": 32,
+        "end": 40,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "反讽式吹捧段落",
+        "start": 45,
+        "end": 52,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "隐性贬损语气",
+        "start": 67,
+        "end": 73,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "299",
+    "category": "古籍修复",
+    "content": "当天还安排了签到、摄影和资料分发。档案室上午完成温湿度巡检，随后由古籍修复师检查书页纤维走向。工作人员先拍照留档，再使用竹纸补配技术处理缺口，最后将明代地方志残页放入专用函套保存。 会议结束后，助理只保留与专题相关的记录。",
+    "gold_spans": [
+      {
+        "text": "古籍修复师",
+        "start": 33,
+        "end": 38,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "竹纸补配技术",
+        "start": 60,
+        "end": 66,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "明代地方志残页",
+        "start": 74,
+        "end": 81,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  },
+  {
+    "corpus_id": "300",
+    "category": "冷门医疗工种",
+    "content": "门诊上午先完成基础登记，随后由假肢矫形师测量躯干角度。家属在旁边填写问卷，医生根据儿童脊柱侧弯支具调整受力点，并参考步态压力分布图安排复查。 旁边的普通参观路线、午餐安排和交通提醒也一并写在公告栏上。",
+    "gold_spans": [
+      {
+        "text": "假肢矫形师",
+        "start": 15,
+        "end": 20,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "儿童脊柱侧弯支具",
+        "start": 41,
+        "end": 49,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      },
+      {
+        "text": "步态压力分布图",
+        "start": 58,
+        "end": 65,
+        "type": "语义稀缺度",
+        "label": "semantic_rare"
+      }
+    ]
+  }
+]
